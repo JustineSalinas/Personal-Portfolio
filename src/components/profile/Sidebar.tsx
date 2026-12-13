@@ -17,14 +17,15 @@ import {
   Users,
   Users2,
   Trophy,
+  Building2,
 } from 'lucide-react';
 import { portfolioData } from '@/data';
 import { hackathons } from '@/lib/hackathons';
-import { ContactModal } from './ContactModal';
-import { ShipWidget } from './ShipWidget';
+import { CONTACT_HREF } from '@/lib/contact';
+import { TalkWidget } from './TalkWidget';
 import { ThemeToggle } from './ThemeToggle';
 
-const { projects, techStack, certifications, testimonials, leadership, resources, gear, personal } =
+const { projects, experience, techStack, certifications, testimonials, leadership, resources, gear, personal } =
   portfolioData;
 
 const stackCount = Object.values(techStack).flat().length;
@@ -55,6 +56,7 @@ const GROUPS: {
     label: 'Portfolio',
     links: [
       { href: '/about', label: 'More about me', icon: User },
+      { href: '/experience', label: 'Experience', icon: Building2, count: pad2(experience.length) },
       { href: '/projects', label: 'Projects', icon: LayoutGrid, count: pad2(projects.length) },
       { href: '/hackathons', label: 'Hackathons', icon: Trophy, count: pad2(hackathonCount) },
       { href: '/stack', label: 'Stack', icon: Layers, count: pad2(stackCount) },
@@ -81,10 +83,18 @@ const NavLink = ({
     onClick={onNavigate}
     className="group flex h-11 items-center gap-2.5 rounded-xl px-3 text-[15px] font-medium text-primary transition-colors hover:bg-surface lg:h-10"
   >
-    <Icon size={16} className="shrink-0 text-muted" strokeWidth={1.75} />
-    <span className="flex-1 truncate">{label}</span>
+    <Icon
+      size={16}
+      className="shrink-0 text-muted transition-all duration-300 ease-out group-hover:-rotate-6 group-hover:scale-110 group-hover:text-primary motion-reduce:transition-none motion-reduce:group-hover:transform-none"
+      strokeWidth={1.75}
+    />
+    <span className="flex-1 truncate transition-transform duration-300 ease-out group-hover:translate-x-0.5 motion-reduce:transition-none motion-reduce:group-hover:transform-none">
+      {label}
+    </span>
     {count !== undefined && (
-      <span className="text-[12px] font-medium text-muted-2">{count}</span>
+      <span className="text-[12px] font-medium text-muted-2 transition-colors duration-200 group-hover:text-primary">
+        {count}
+      </span>
     )}
   </Link>
 );
@@ -98,7 +108,7 @@ const GroupLabel = ({ children }: { children: React.ReactNode }) => (
  * hidden): a slim top bar with a menu button that opens a slide-in panel
  * holding the same links, the Contact button, and the theme toggle.
  */
-const MobileMenu = ({ onContact }: { onContact: () => void }) => {
+const MobileMenu = () => {
   const [open, setOpen] = useState(false);
   const panelRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -182,17 +192,16 @@ const MobileMenu = ({ onContact }: { onContact: () => void }) => {
             </div>
 
             <div className="px-3">
-              <button
-                type="button"
-                onClick={() => {
-                  close();
-                  onContact();
-                }}
+              <a
+                href={CONTACT_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={close}
                 className="flex h-[46px] w-full items-center gap-2 rounded-full px-4 text-[15px] font-medium text-primary shadow-[inset_0_0_0_1px_var(--border),0_1px_2px_rgba(17,17,19,0.06),0_4px_10px_rgba(17,17,19,0.04)] transition-colors hover:bg-surface"
               >
                 <Mail size={16} strokeWidth={1.75} />
                 Contact
-              </button>
+              </a>
             </div>
 
             <nav aria-label="Section links" className="mt-3 flex-1 px-2 pb-3">
@@ -245,9 +254,6 @@ const MobileMenu = ({ onContact }: { onContact: () => void }) => {
  * navigation.
  */
 export const Sidebar = () => {
-  const [contactOpen, setContactOpen] = useState(false);
-  const closeContact = useCallback(() => setContactOpen(false), []);
-
   return (
     <>
     <aside className="fixed left-3 top-3 bottom-3 z-30 hidden w-[260px] flex-col overflow-hidden rounded-[26px] border border-border bg-background shadow-[0_1px_2px_rgba(17,17,19,0.04),0_8px_24px_-12px_rgba(17,17,19,0.08)] lg:flex">
@@ -258,17 +264,17 @@ export const Sidebar = () => {
         </Link>
       </div>
 
-      {/* Contact pill: opens the contact popup */}
+      {/* Contact pill: opens a Gmail compose window */}
       <div className="px-3">
-        <button
-          type="button"
-          onClick={() => setContactOpen(true)}
-          aria-haspopup="dialog"
+        <a
+          href={CONTACT_HREF}
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex h-[46px] w-full items-center gap-2 rounded-full px-4 text-[15px] font-medium text-primary shadow-[inset_0_0_0_1px_var(--border),inset_0_1px_0_0_rgba(255,255,255,0.6),0_1px_2px_rgba(17,17,19,0.06),0_4px_10px_rgba(17,17,19,0.04)] transition-colors hover:bg-surface"
         >
           <Mail size={16} strokeWidth={1.75} />
           Contact
-        </button>
+        </a>
       </div>
 
       {/* Nav */}
@@ -313,9 +319,8 @@ export const Sidebar = () => {
         </div>
       </div>
     </aside>
-    <MobileMenu onContact={() => setContactOpen(true)} />
-    <ShipWidget />
-    {contactOpen && <ContactModal onClose={closeContact} />}
+    <MobileMenu />
+    <TalkWidget />
     </>
   );
 };

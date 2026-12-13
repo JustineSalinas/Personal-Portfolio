@@ -14,7 +14,7 @@ export const BuildingNow = () => (
     {portfolioData.building.map((item) => {
       const { role, logo, demo, repo } = item;
       const href = demo ?? repo;
-      const shell = 'group flex items-start gap-4 py-4';
+      const shell = 'hover-row group flex items-start gap-4 py-4';
 
       const body = (
         <>
@@ -25,18 +25,18 @@ export const BuildingNow = () => (
               width={44}
               height={44}
               unoptimized={isSvg(logo)}
-              className="h-11 w-11 shrink-0 rounded-lg border border-border bg-surface object-contain p-1.5"
+              className="row-pop h-11 w-11 shrink-0 rounded-lg border border-border bg-surface object-contain p-1.5"
             />
           ) : (
             <span
               aria-hidden="true"
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-border bg-surface text-[15px] font-medium text-muted"
+              className="row-pop flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-border bg-surface text-[15px] font-medium text-muted"
             >
               {item.name.charAt(0)}
             </span>
           )}
 
-          <div className="min-w-0 flex-1">
+          <div className="row-shift min-w-0 flex-1">
             <p className="flex items-center gap-2 text-[15.5px] font-medium leading-tight text-primary">
               <span className="truncate">{item.name}</span>
               <span className="flex h-[20px] shrink-0 items-center rounded-full border border-border-strong px-2 text-[11px] font-medium text-muted">
@@ -62,7 +62,7 @@ export const BuildingNow = () => (
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          className={`${shell} transition-opacity hover:opacity-80`}
+          className={shell}
         >
           {body}
         </a>

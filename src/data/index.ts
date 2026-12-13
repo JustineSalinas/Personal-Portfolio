@@ -52,7 +52,7 @@ export const portfolioData = {
       {
         value: "700+",
         label: "People served",
-        detail: "Systems I have led are in daily use by hundreds of students, staff, and clinic teams.",
+        detail: "Systems I have led are in daily use by hundreds of students and staff.",
       },
       {
         value: "8",
@@ -293,6 +293,13 @@ export const portfolioData = {
   }[],
   experience: [
     {
+      role: "Full-time Intern",
+      company: "SNOWTEE",
+      date: "2027",
+      location: "Remote",
+      bullets: [] as string[],
+    },
+    {
       role: "Back-End AI Engineering Intern (71 days)",
       company: "FlyRank AI",
       logo: "/logos/flyrank.svg",
@@ -319,6 +326,8 @@ export const portfolioData = {
     },
     {
       role: "Project Manager & Lead Developer",
+      // Left off the home page summary; still listed on the Experience page.
+      homeHidden: true,
       company: "PharmaTrack | University of San Agustin, Pharmacy Department",
       logo: "/logos/USALOGO.png",
       date: "2026",
@@ -327,18 +336,6 @@ export const portfolioData = {
         "Led a full-stack QR-based attendance system for 700+ Pharmacy students, eliminating all physical hardware dependencies and replacing manual paper-based processes entirely.",
         "Built a role-based access platform with three distinct portals (Student, Faculty, Admin) using Next.js 14 App Router, Supabase Auth, and PostgreSQL with row-level security policies.",
         "Delivered a full Admin analytics dashboard with CSV/PDF export, system-wide attendance logs, and user management providing department leadership with live operational visibility."
-      ]
-    },
-    {
-      role: "Full-Stack Developer · 1st Runner-Up",
-      company: "Solmate / E-Ferry | Nexus Philippines Hackathon",
-      logo: "/logos/solmate.png",
-      date: "May 21–23, 2026",
-      location: "Philippines",
-      bullets: [
-        "Built E-Ferry (Solmate), a web-based financial and telemetry dashboard acting as the digital brain for the E-Bangka, bridging hardware IoT data with capital planning for electric ferry operations.",
-        "Earned 1st Runner-Up at the Nexus Philippines Hackathon: Hacking the Future of Energy, competing against university-level teams with a fully functional deployed MVP in under 3 days.",
-        "Integrated real-time telemetry feeds into a React/TypeScript dashboard using Recharts and MapLibre GL, demonstrating cross-domain ability across IoT, geospatial mapping, and financial analytics."
       ]
     },
     {
@@ -1035,10 +1032,12 @@ export const portfolioData = {
     awardImages?: string[];
   }[],
   tools: [
-    { name: "Claude Pro Plan", description: "AI assistant, 5 months on Pro" },
+    { name: "Claude Pro Plan", description: "AI assistant, 7 months on Pro" },
     { name: "Cursor IDE", description: "AI code editor" },
     { name: "Antigravity (Agentic IDE)", description: "Agentic IDE" },
   ] as { name: string; description: string }[],
+  // The handful of tools shown on the home page. The full list is `techStack`.
+  stackHighlights: ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Supabase", "Tailwind CSS", "Firebase", "Vercel"],
   techStack: {
     "Frontend": ["HTML5", "CSS3", "TypeScript", "React", "Next.js", "Tailwind CSS"],
     "Backend": ["Node.js", "Express", "Python", "Java"],

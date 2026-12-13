@@ -24,9 +24,16 @@ export const ExperienceList = ({
         const logo = 'logo' in item ? (item.logo as string | undefined) : undefined;
         const tech = 'techStack' in item ? (item.techStack as string[] | undefined) : undefined;
         return (
-          <div key={`${item.company}-${item.date}`} className={showLogos ? 'flex gap-4' : undefined}>
-            {showLogos && <LogoTile logo={logo} name={name} />}
-            <div className="min-w-0 flex-1">
+          <div
+            key={`${item.company}-${item.date}`}
+            className={`hover-row -my-3 py-3 ${showLogos ? 'flex gap-4' : ''}`}
+          >
+            {showLogos && (
+              <span className="row-pop inline-flex h-fit">
+                <LogoTile logo={logo} name={name} />
+              </span>
+            )}
+            <div className="row-shift min-w-0 flex-1">
               <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <p className="text-[16px] text-primary">
                   <span className="font-medium">{item.role}</span>
@@ -34,7 +41,7 @@ export const ExperienceList = ({
                 </p>
                 <p className="text-[14px] text-muted">{item.date}</p>
               </div>
-              <ul className="mt-3 space-y-1.5">
+              <ul className={`space-y-1.5 ${item.bullets.length ? 'mt-3' : ''}`}>
                 {item.bullets.map((b, i) => (
                   <li
                     key={i}

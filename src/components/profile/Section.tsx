@@ -32,7 +32,7 @@ export const Section = ({
 
 /** Small pill used for tech tags and overflow counters. */
 export const Tag = ({ children }: { children: React.ReactNode }) => (
-  <span className="inline-flex items-center rounded-md border border-border bg-surface px-1.5 py-0.5 text-[13px] leading-4 text-secondary whitespace-nowrap">
+  <span className="inline-flex items-center rounded-md border border-border bg-surface px-1.5 py-0.5 text-[13px] leading-4 text-secondary whitespace-nowrap transition-all duration-200 hover:-translate-y-px hover:border-border-strong hover:text-primary motion-reduce:transition-none motion-reduce:hover:transform-none">
     {children}
   </span>
 );

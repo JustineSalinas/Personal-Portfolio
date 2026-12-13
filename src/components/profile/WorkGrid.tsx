@@ -24,7 +24,7 @@ export const ProjectRow = ({ project }: { project: Project }) => {
 
   const body = (
     <>
-      <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-border bg-surface">
+      <div className="row-pop relative h-11 w-11 shrink-0 overflow-hidden rounded-lg border border-border bg-surface">
         {cover ? (
           <Image src={cover} alt="" fill sizes="44px" className="object-cover object-top" />
         ) : (
@@ -33,7 +33,7 @@ export const ProjectRow = ({ project }: { project: Project }) => {
           </div>
         )}
       </div>
-      <div className="min-w-0 flex-1">
+      <div className="row-shift min-w-0 flex-1">
         <p className="flex items-center gap-2 text-[15.5px] font-medium leading-tight text-primary">
           <span className="truncate">{project.title}</span>
           {study && (
@@ -50,7 +50,7 @@ export const ProjectRow = ({ project }: { project: Project }) => {
     </>
   );
 
-  const shell = 'group flex items-center gap-4 py-4 transition-opacity hover:opacity-80';
+  const shell = 'hover-row group flex items-center gap-4 py-4';
 
   return href ? (
     <a

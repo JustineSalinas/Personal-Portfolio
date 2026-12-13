@@ -79,10 +79,12 @@ export default function LinksPage() {
               href={link.url}
               target={external ? '_blank' : undefined}
               rel={external ? 'noopener noreferrer' : undefined}
-              className="group flex items-center gap-4 py-4 transition-opacity hover:opacity-80"
+              className="hover-row group flex items-center gap-4 py-4"
             >
-              <LogoTile name={link.name} />
-              <span className="flex-1 text-[15.5px] font-medium text-primary">{link.name}</span>
+              <span className="row-pop inline-flex">
+                <LogoTile name={link.name} />
+              </span>
+              <span className="row-shift flex-1 text-[15.5px] font-medium text-primary">{link.name}</span>
               <ArrowUpRight
                 size={16}
                 className="shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"

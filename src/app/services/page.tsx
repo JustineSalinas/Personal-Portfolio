@@ -52,8 +52,8 @@ export default function ServicesPage() {
 
       <div className="mt-8 divide-y divide-border">
         {portfolioData.personal.services.map((service) => (
-          <div key={service.name} className="py-4">
-            <p className="text-[15.5px] font-medium text-primary">{service.name}</p>
+          <div key={service.name} className="hover-row py-4">
+            <p className="row-shift text-[15.5px] font-medium text-primary">{service.name}</p>
             <p className="mt-1 text-[14.5px] leading-relaxed text-secondary">{service.description}</p>
           </div>
         ))}

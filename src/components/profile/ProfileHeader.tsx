@@ -56,7 +56,7 @@ export const ProfileHeader = () => {
           so it keeps a readable width. Named grid areas place the same elements
           differently per breakpoint; balanced proportions eliminate awkward gaps. */}
       <div className="grid grid-cols-[140px_1fr] gap-x-4 [grid-template-areas:'photo_identity'_'photo_action'_'headline_headline'] [grid-template-rows:auto_1fr_auto] sm:grid-cols-[220px_1fr] sm:gap-x-7 sm:[grid-template-areas:'photo_identity'_'photo_headline'_'photo_action'] sm:[grid-template-rows:auto_1fr_auto]">
-        <div className="relative aspect-[2/3] overflow-hidden rounded-2xl border border-border bg-surface [grid-area:photo]">
+        <div className="group/photo relative aspect-[2/3] overflow-hidden rounded-2xl border border-border bg-surface transition-shadow duration-500 hover:shadow-xl hover:shadow-black/10 [grid-area:photo]">
           {/* The photo is 2:3 and so is this box, so object-cover shows all of it, uncropped.
               Served as-is (already web-sized, quality 92) so the optimizer cannot soften it. */}
           <Image
@@ -66,7 +66,7 @@ export const ProfileHeader = () => {
             priority
             unoptimized
             sizes="(min-width: 640px) 220px, 140px"
-            className="object-cover"
+            className="object-cover transition-transform duration-700 ease-out group-hover/photo:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover/photo:scale-100"
           />
         </div>
 
@@ -100,9 +100,13 @@ export const ProfileHeader = () => {
         <div className="mt-4 self-start [grid-area:action] sm:mt-0 sm:self-end">
           <button
             onClick={() => setIsResumeOpen(true)}
-            className="flex h-11 items-center gap-2 rounded-full border border-border-strong px-5 text-[14px] font-medium text-primary transition-colors hover:bg-surface"
+            className="hover-lift group/resume flex h-11 items-center gap-2 rounded-full border border-border-strong px-5 text-[14px] font-medium text-primary hover:bg-surface"
           >
-            <FileText size={15} strokeWidth={1.75} />
+            <FileText
+              size={15}
+              strokeWidth={1.75}
+              className="transition-transform duration-300 ease-out group-hover/resume:-rotate-6 group-hover/resume:scale-110 motion-reduce:transition-none motion-reduce:group-hover/resume:transform-none"
+            />
             Resume
           </button>
         </div>
@@ -131,10 +135,10 @@ export const ProfileHeader = () => {
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
           Project management
         </span>
-        <span className="flex h-8 items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary">
+        <span className="hover-lift flex h-8 cursor-default items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary hover:bg-surface hover:text-primary">
           Product delivery
         </span>
-        <span className="flex h-8 items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary">
+        <span className="hover-lift flex h-8 cursor-default items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary hover:bg-surface hover:text-primary">
           Applied AI
         </span>
       </div>
@@ -144,9 +148,9 @@ export const ProfileHeader = () => {
       {/* Big three-up stats */}
       <div className="mt-8 grid grid-cols-3 gap-6">
         {stats.map((s) => (
-          <div key={s.label}>
-            <p className="text-[30px] font-medium leading-tight text-primary">{s.value}</p>
-            <p className="mt-1 text-[14px] text-muted">{s.label}</p>
+          <div key={s.label} className="group/stat cursor-default">
+            <p className="text-[30px] font-medium leading-tight text-primary transition-transform duration-300 ease-out group-hover/stat:-translate-y-0.5 group-hover/stat:scale-105 motion-reduce:transition-none motion-reduce:group-hover/stat:transform-none origin-left">{s.value}</p>
+            <p className="mt-1 text-[14px] text-muted transition-colors duration-200 group-hover/stat:text-primary">{s.label}</p>
           </div>
         ))}
       </div>
