@@ -56,7 +56,7 @@ export const ProductShowcase = ({
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-[13.5px] font-medium text-primary hover:text-muted"
+            className="inline-flex min-h-6 items-center gap-1 text-[13.5px] font-medium text-primary hover:text-muted"
           >
             Try the beta
             <ArrowUpRight size={14} />
