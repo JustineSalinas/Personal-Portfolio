@@ -21,6 +21,7 @@ const FIT_ON_OPEN_BELOW = 600;
 const PAGES = [
   { src: '/resume-page-1.webp', label: 'Page 1: Summary, Education & Experience' },
   { src: '/resume-page-2.webp', label: 'Page 2: Projects, Skills & Certifications' },
+  { src: '/resume-page-3.webp', label: 'Page 3: Certifications (continued)' },
 ];
 
 interface ResumeModalProps {
@@ -133,7 +134,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               </h2>
               {/* Wraps to three lines on a phone and doubles the header height. */}
               <p className="hidden text-[12px] text-muted sm:block">
-                {personal.name} · 2 pages
+                {personal.name} · {PAGES.length} pages
               </p>
             </div>
           </div>

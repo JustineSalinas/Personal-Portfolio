@@ -295,6 +295,7 @@ export const portfolioData = {
     {
       role: "Full-time Intern",
       company: "SNOWTEE",
+      logo: "/logos/snowtee.png",
       date: "2027",
       location: "Remote",
       bullets: [] as string[],
@@ -558,12 +559,14 @@ export const portfolioData = {
   building: [
     {
       name: "GovPath",
+      logo: "/logos/govpath.png",
       role: "Frontend Developer",
       demo: "https://govpath-tau.vercel.app",
       blurb: "A guide that helps Iloilo residents find the right office, the documents they need, and what it costs, before they make the trip.",
     },
     {
       name: "ClauseGuard",
+      logo: "/logos/clauseguard.png",
       role: "Founder & Developer",
       blurb: "SaaS contract clause identification and risk flagging for Philippine freelancers and small businesses.",
     },
@@ -585,6 +588,7 @@ export const portfolioData = {
       demo: "https://govpath-tau.vercel.app",
       badge: "CODE 99: CSS HACKATHON 2027",
       placement: "Top 13 out of 24 teams",
+      image: "/logos/govpath.png",
     },
     {
       title: "Usage Metering & Billing Engine",
@@ -974,6 +978,15 @@ export const portfolioData = {
       image: "/projects/commit.webp"
     },
     {
+      title: "Perpetua",
+      oneLiner: "AI-agent support platform that resolves customer conversations across every channel",
+      year: "2026",
+      role: "Solo Developer",
+      description: "An AI-agent support platform that resolves customer conversations, not just chats, across channels like WhatsApp, Messenger, Instagram, email, and live chat from one shared inbox.",
+      techStack: [] as string[],
+      demo: "https://perpetua-ruby.vercel.app",
+    },
+    {
       title: "Famly",
       oneLiner: "Collaborative Family Financial Tracker",
       year: "2026",
@@ -1016,6 +1029,7 @@ export const portfolioData = {
       dates: "Dec 12–13, 2026 (Remote)",
       startDate: "2026-12-12",
       oneLiner: "Built an AI agent to optimize marketing campaign budget allocation across 500 cases.",
+      roles: ["Solo Developer"],
     },
   ] as {
     title: string;
