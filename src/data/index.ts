@@ -974,7 +974,6 @@ export const portfolioData = {
       role: "Solo Developer",
       description: "An agile workspace for developers combining a Markdown code journal, Pomodoro focus sessions, and sprint task management. Features PWA offline support and real-time collaboration built with Next.js 15, Supabase, and Clerk.",
       techStack: ["Next.js 15", "TypeScript 5", "Supabase", "PostgreSQL", "Clerk"],
-      demo: "https://commit-beta.vercel.app",
       image: "/projects/commit.webp"
     },
     {
