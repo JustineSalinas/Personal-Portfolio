@@ -153,7 +153,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <button
                 onClick={() => setZoom(1)}
                 title="Reset zoom"
-                className="w-11 text-center font-mono text-[11px] tabular-nums text-muted hover:text-primary"
+                className="w-11 text-center font-mono text-[12px] tabular-nums text-muted hover:text-primary"
               >
                 {Math.round(zoom * 100)}%
               </button>
