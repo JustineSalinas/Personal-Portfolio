@@ -4,7 +4,7 @@ import { portfolioData } from '@/data';
 
 type Project = (typeof portfolioData.projects)[number];
 
-export const coverOf = (p: Project) =>
+const coverOf = (p: Project) =>
   ('image' in p && p.image) || ('images' in p && p.images?.[0]) || null;
 
 /**
