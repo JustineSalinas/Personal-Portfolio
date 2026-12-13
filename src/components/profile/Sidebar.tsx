@@ -155,7 +155,7 @@ const MobileMenu = () => {
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-40 flex h-14 items-center justify-between border-b border-border bg-background/90 px-4 backdrop-blur lg:hidden">
-        <Link href="/" className="text-[15.5px] font-medium text-primary">
+        <Link href="/" className="inline-flex min-h-6 items-center text-[15.5px] font-medium text-primary">
           {personal.name}
         </Link>
         <button
@@ -259,7 +259,7 @@ export const Sidebar = () => {
     <aside className="fixed left-3 top-3 bottom-3 z-30 hidden w-[260px] flex-col overflow-hidden rounded-[26px] border border-border bg-background shadow-[0_1px_2px_rgba(17,17,19,0.04),0_8px_24px_-12px_rgba(17,17,19,0.08)] lg:flex">
       {/* Header: name + collapse button */}
       <div className="flex items-center justify-between px-5 pt-4 pb-3">
-        <Link href="/" className="text-[15.5px] font-medium text-primary">
+        <Link href="/" className="inline-flex min-h-6 items-center text-[15.5px] font-medium text-primary">
           {personal.name}
         </Link>
       </div>
