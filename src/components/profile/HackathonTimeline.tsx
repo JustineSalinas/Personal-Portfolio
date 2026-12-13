@@ -150,7 +150,7 @@ export const HackathonTimeline = () => {
 
                   {roles && roles.length > 0 && (
                     <div className="mt-3">
-                      <p className="text-[11.5px] font-medium uppercase tracking-wider text-muted-2">
+                      <p className="text-[12px] font-medium uppercase tracking-wider text-muted-2">
                         My roles
                       </p>
                       <ul className="mt-1.5 flex flex-wrap gap-1.5">

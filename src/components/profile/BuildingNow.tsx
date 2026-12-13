@@ -39,7 +39,7 @@ export const BuildingNow = () => (
           <div className="row-shift min-w-0 flex-1">
             <p className="flex items-center gap-2 text-[15.5px] font-medium leading-tight text-primary">
               <span className="truncate">{item.name}</span>
-              <span className="flex h-[20px] shrink-0 items-center rounded-full border border-border-strong px-2 text-[11px] font-medium text-muted">
+              <span className="flex h-[20px] shrink-0 items-center rounded-full border border-border-strong px-2 text-[12px] font-medium text-muted">
                 In progress
               </span>
             </p>
