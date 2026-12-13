@@ -1037,7 +1037,7 @@ export const portfolioData = {
     { name: "Antigravity (Agentic IDE)", description: "Agentic IDE" },
   ] as { name: string; description: string }[],
   // The handful of tools shown on the home page. The full list is `techStack`.
-  stackHighlights: ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Supabase", "Tailwind CSS", "Firebase", "Vercel"],
+  stackHighlights: ["Claude Code", "Cursor", "AI Agents", "Antigravity", "TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL", "Supabase", "Tailwind CSS", "Firebase", "Vercel"],
   techStack: {
     "Frontend": ["HTML5", "CSS3", "TypeScript", "React", "Next.js", "Tailwind CSS"],
     "Backend": ["Node.js", "Express", "Python", "Java"],

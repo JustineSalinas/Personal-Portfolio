@@ -4,7 +4,7 @@ import { portfolioData } from '@/data';
 
 type Project = (typeof portfolioData.projects)[number];
 
-const coverOf = (p: Project) =>
+export const coverOf = (p: Project) =>
   ('image' in p && p.image) || ('images' in p && p.images?.[0]) || null;
 
 /**
@@ -36,11 +36,6 @@ export const ProjectRow = ({ project }: { project: Project }) => {
       <div className="row-shift min-w-0 flex-1">
         <p className="flex items-center gap-2 text-[15.5px] font-medium leading-tight text-primary">
           <span className="truncate">{project.title}</span>
-          {study && (
-            <span className="flex h-[20px] shrink-0 items-center rounded-full border border-border-strong px-2 text-[11px] font-medium text-muted">
-              Case study
-            </span>
-          )}
         </p>
         <p className="mt-1 line-clamp-1 text-[14px] text-muted">{project.oneLiner}</p>
       </div>

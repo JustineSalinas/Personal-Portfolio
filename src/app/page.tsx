@@ -6,7 +6,6 @@ import { Section } from '@/components/profile/Section';
 import { ExperienceTable } from '@/components/profile/ExperienceTable';
 import { StackChips } from '@/components/profile/StackChips';
 import { BuildingNow } from '@/components/profile/BuildingNow';
-import { ProjectsPreview } from '@/components/profile/ProjectsPreview';
 import { GithubHeatmap } from '@/components/profile/GithubHeatmap';
 import { HomeFooter } from '@/components/profile/HomeFooter';
 import { portfolioData } from '@/data';
@@ -97,11 +96,15 @@ export default function Home() {
           <StackChips />
         </Section>
 
-        <Section id="projects" label="Projects">
-          <ProjectsPreview />
-        </Section>
-
-        <Section id="building" label="Currently building">
+        <Section
+          id="building"
+          label="Currently building"
+          action={
+            <Link href="/projects" className="text-[14px] font-medium text-muted hover:text-primary">
+              All projects →
+            </Link>
+          }
+        >
           <BuildingNow />
         </Section>
 

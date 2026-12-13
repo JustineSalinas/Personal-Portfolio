@@ -37,6 +37,17 @@ const STACK_LOGOS: Record<string, string> = {
   'Vercel': '/logos/stack/vercel.svg',
 };
 
+// Marks whose SVG is filled pure white (#FFFFFF).
+const WHITE_MARKS = new Set([
+  '/logos/stack/cursor.svg',
+  '/logos/stack/express.svg',
+  '/logos/stack/github.svg',
+  '/logos/stack/nextdotjs.svg',
+  '/logos/stack/notion.svg',
+  '/logos/stack/onnx.svg',
+  '/logos/stack/vercel.svg',
+]);
+
 export const StackGrid = () => (
   <div className="peek peek-rows rounded-xl border border-border bg-background px-1.5">
     {Object.entries(portfolioData.techStack).map(([category, items]) => (
@@ -51,22 +62,23 @@ export const StackGrid = () => (
             return (
               <span
                 key={item}
-                className="inline-flex cursor-default items-center gap-1.5 rounded-md border border-border bg-surface py-0.5 pl-1.5 pr-2 text-[15px] text-secondary transition-colors duration-200 hover:border-primary/25 hover:text-primary"
+                className="inline-flex cursor-default items-center gap-1.5 rounded-md border border-border bg-surface py-0.5 pl-2 pr-2 text-[15px] text-secondary transition-colors duration-200 hover:border-primary/25 hover:text-primary"
               >
                 {logo && (
-                  // Fixed dark chip, independent of theme, so brand marks that
-                  // ship white (Next.js, Vercel, GitHub...) stay visible in
-                  // light mode too rather than vanishing against a light pill.
-                  <span className="flex h-4 w-4 shrink-0 items-center justify-center rounded-sm bg-neutral-900">
-                    <Image
-                      src={logo}
-                      alt=""
-                      width={12}
-                      height={12}
-                      unoptimized={isSvg(logo)}
-                      className="h-3 w-3 object-contain"
-                    />
-                  </span>
+                  // No backing tile: coloured marks sit directly on the pill.
+                  // The few marks that ship pure white (Next.js, GitHub,
+                  // Vercel...) are inverted to black in light mode so they
+                  // stay visible, and left white in dark mode.
+                  <Image
+                    src={logo}
+                    alt=""
+                    width={14}
+                    height={14}
+                    unoptimized={isSvg(logo)}
+                    className={`h-3.5 w-3.5 shrink-0 object-contain ${
+                      WHITE_MARKS.has(logo) ? 'invert dark:invert-0' : ''
+                    }`}
+                  />
                 )}
                 {item}
               </span>

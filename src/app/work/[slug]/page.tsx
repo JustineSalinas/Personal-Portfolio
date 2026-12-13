@@ -117,7 +117,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
           <header className="mt-6">
             <p className="text-[14px] text-muted">
-              Case study{project.year && ` · ${project.year}`}{project.role && ` · ${project.role}`}
+              {[project.year, project.role].filter(Boolean).join(' · ')}
             </p>
             <h1 className="mt-2 text-[30px] font-medium leading-tight tracking-[-0.01em] text-primary">
               {project.title}
