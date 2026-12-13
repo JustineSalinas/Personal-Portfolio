@@ -53,7 +53,7 @@ export default function Home() {
           action={
             <Link
               href="/services"
-              className="text-[14px] font-medium text-muted hover:text-primary"
+              className="inline-flex min-h-6 items-center text-[14px] font-medium text-muted hover:text-primary"
             >
               View all
             </Link>
@@ -75,7 +75,7 @@ export default function Home() {
           action={
             <Link
               href="/experience"
-              className="text-[14px] font-medium text-muted hover:text-primary"
+              className="inline-flex min-h-6 items-center text-[14px] font-medium text-muted hover:text-primary"
             >
               Full history →
             </Link>
@@ -88,7 +88,7 @@ export default function Home() {
           id="stack"
           label="Stack"
           action={
-            <Link href="/stack" className="text-[14px] font-medium text-muted hover:text-primary">
+            <Link href="/stack" className="inline-flex min-h-6 items-center text-[14px] font-medium text-muted hover:text-primary">
               View all →
             </Link>
           }
@@ -100,7 +100,7 @@ export default function Home() {
           id="building"
           label="Currently building"
           action={
-            <Link href="/projects" className="text-[14px] font-medium text-muted hover:text-primary">
+            <Link href="/projects" className="inline-flex min-h-6 items-center text-[14px] font-medium text-muted hover:text-primary">
               All projects →
             </Link>
           }
