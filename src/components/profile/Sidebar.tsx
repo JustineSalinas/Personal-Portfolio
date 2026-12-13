@@ -2,6 +2,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import {
   Menu,
   X,
@@ -77,11 +78,15 @@ const NavLink = ({
   icon: React.ElementType;
   count?: string;
   onNavigate?: () => void;
-}) => (
+}) => {
+  const pathname = usePathname();
+  const current = pathname === href || (href !== '/' && pathname.startsWith(`${href}/`));
+  return (
   <Link
     href={href}
     onClick={onNavigate}
-    className="group flex h-11 items-center gap-2.5 rounded-xl px-3 text-[15px] font-medium text-primary transition-colors hover:bg-surface lg:h-10"
+    aria-current={current ? 'page' : undefined}
+    className={`group flex h-11 items-center gap-2.5 rounded-xl px-3 text-[15px] font-medium text-primary transition-colors hover:bg-surface lg:h-10 ${current ? 'bg-surface' : ''}`}
   >
     <Icon
       size={16}
@@ -97,7 +102,8 @@ const NavLink = ({
       </span>
     )}
   </Link>
-);
+  );
+};
 
 const GroupLabel = ({ children }: { children: React.ReactNode }) => (
   <p className="px-3 pb-1.5 pt-3 text-[12px] font-medium text-muted-2">{children}</p>
