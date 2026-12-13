@@ -21,7 +21,7 @@ const { results, services } = portfolioData.personal;
  */
 export default function Home() {
   return (
-    <main className="relative min-h-screen bg-page">
+    <main id="main" tabIndex={-1} className="relative min-h-screen bg-page outline-none">
       <Sidebar />
 
       <div className="mx-auto w-full max-w-[640px] px-6 pb-10 pt-[84px] lg:pl-6 lg:pr-6 lg:pt-10">

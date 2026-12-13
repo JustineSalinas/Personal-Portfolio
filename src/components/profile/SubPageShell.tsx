@@ -10,7 +10,7 @@ import { HomeFooter } from './HomeFooter';
  * SubPageShell and by the case-study pages, so every page feels like one site.
  */
 export const PageFrame = ({ children }: { children: React.ReactNode }) => (
-  <main className="relative min-h-screen bg-page">
+  <main id="main" tabIndex={-1} className="relative min-h-screen bg-page outline-none">
     <Sidebar />
     <div className="mx-auto w-full max-w-[640px] px-6 pb-10 pt-[84px] lg:pl-6 lg:pr-6 lg:pt-10">
       {children}
