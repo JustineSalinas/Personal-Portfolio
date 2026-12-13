@@ -23,6 +23,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ajsalinas.vercel.app"),
+  alternates: { canonical: "./" },
   title: {
     default: "Adrian Salinas | AI Engineer",
     template: "%s | Adrian Salinas",
