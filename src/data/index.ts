@@ -488,7 +488,6 @@ export const portfolioData = {
       date: "2026",
       categories: ["Project Management", "Agile & Scrum", "Course Certificate"],
       link: "https://www.udemy.com/certificate/UC-8d5096f4-77eb-4ad9-9efc-e24adaeb3ae3/",
-      image: "/certs/pm-waterfall-agile.png",
       logo: "/logos/udemy.svg"
     },
     {
@@ -524,7 +523,6 @@ export const portfolioData = {
       date: "2025",
       categories: ["Project Management", "Course Certificate"],
       link: "https://www.udemy.com/certificate/UC-cca1f8fe-aa32-49c9-86ca-9f3e8bb7f8ab/",
-      image: "/certs/design-thinking.png",
       logo: "/logos/udemy.svg"
     },
     {
@@ -533,7 +531,6 @@ export const portfolioData = {
       date: "2025",
       categories: ["Project Management", "Agile & Scrum", "Course Certificate"],
       link: "https://www.udemy.com/certificate/UC-973a419c-1ea4-45ef-b8a2-028d7f847d9e/",
-      image: "/certs/pm-dual.png",
       logo: "/logos/udemy.svg"
     },
     {
