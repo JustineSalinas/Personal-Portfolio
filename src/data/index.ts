@@ -116,7 +116,7 @@ export const portfolioData = {
         "IBM Bob 2.0 Global Online Hackathon, Sep 25–27, 2026 (Remote), built Repo Autopsy, a tool that scores public GitHub repositories for new-contributor onboarding",
       ],
       local: [
-        "Code 99: CSS Hackathon 2027 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
+        "Code 99: CSS Hackathon 2026 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
         "Hack Iloilo 2026 (the 2026 Iloilo Province Startup Hackathon), Top 8 Finalist out of 45 entries, Oct 14–16, 2026, Team KasCoders (as team lead, who developed and trained the Tesseract and Qwen OCR models and handled system architecture and business scalability), pitched Gilayon, an offline-first clinic records system validated on-site with the Hospital Management Officer of the Province of Iloilo",
       ],
     },
@@ -141,7 +141,7 @@ export const portfolioData = {
   recentActivity: [
     {
       date: "Dec 12, 2026",
-      title: "Code 99: CSS Hackathon 2027 @ Central Philippine University",
+      title: "Code 99: CSS Hackathon 2026 @ Central Philippine University",
       quote:
         "I believe the best products come from people who love a problem enough to stay with it, even after the finish line.",
       body:
@@ -583,7 +583,7 @@ export const portfolioData = {
       solution: "Answers questions in English, Filipino, and Hiligaynon across 15 core services, including PSA, NBI, LTO, SSS, passport, business permit, and barangay certification. It maps offices, including about 180 barangay halls, with route guidance, shows the source and last-verified date for each answer, and saves checklists for signed-in users. It does not generate answers with a language model: it searches hand-verified service records and returns the matching record as written, so it can't invent a fee or requirement, and it says so when it isn't confident.",
       techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "BM25 Search", "Vercel"],
       demo: "https://govpath-tau.vercel.app",
-      badge: "CODE 99: CSS HACKATHON 2027",
+      badge: "CODE 99: CSS HACKATHON 2026",
       placement: "Top 13 out of 24 teams",
       image: "/logos/govpath.png",
     },
