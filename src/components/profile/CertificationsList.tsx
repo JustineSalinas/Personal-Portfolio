@@ -55,14 +55,16 @@ export const CertificationsList = () => (
               rel="noopener noreferrer"
               className="group flex items-center gap-3 border-b border-border py-3 last:border-b-0 transition-colors hover:bg-surface/50 -mx-3 px-3 rounded-lg"
             >
-              <Image
-                src={cert.logo || cert.image}
-                alt={cert.issuer}
-                width={40}
-                height={40}
-                unoptimized={isSvg(cert.logo || cert.image)}
-                className="h-10 w-10 shrink-0 rounded-lg border border-border bg-surface object-contain p-1"
-              />
+              {(cert.logo || cert.image) && (
+                <Image
+                  src={(cert.logo || cert.image) as string}
+                  alt={cert.issuer}
+                  width={40}
+                  height={40}
+                  unoptimized={isSvg((cert.logo || cert.image) as string)}
+                  className="h-10 w-10 shrink-0 rounded-lg border border-border bg-surface object-contain p-1"
+                />
+              )}
               <div className="min-w-0 flex-1">
                 <span className="block text-[16px] font-medium leading-snug text-primary">
                   {cert.title}
