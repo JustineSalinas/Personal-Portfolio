@@ -126,7 +126,7 @@ export const PhotoCarousel = ({ slides }: { slides: Slide[] }) => {
                 aria-selected={i === index}
                 aria-label={`Show photo ${i + 1}: ${s.title}`}
                 onClick={() => setIndex(i)}
-                className={`h-1.5 rounded-full transition-all ${
+                className={`relative h-1.5 rounded-full transition-all before:absolute before:-inset-[9px] before:content-[''] ${
                   i === index ? 'w-5 bg-primary' : 'w-1.5 bg-border-strong hover:bg-muted'
                 }`}
               />
