@@ -2,50 +2,69 @@ export const portfolioData = {
   personal: {
     name: "Adrian Salinas",
     initials: "AJ",
-    title: "AI Engineer",
+    title: "Founder & Technical Project Manager",
     location: "Iloilo City, Philippines",
     availability: "AVAILABLE FOR OPPORTUNITIES",
-    bio: "Full-Stack Developer, 2x National Hackathon Winner Awardee, and IT Solutions Founder from Iloilo with a niche in technical project management and AI systems. I build with Next.js, TypeScript, Supabase, and Python.",
+    bio: "Founder of Cascade Development Group, 2x National Hackathon Awardee, and technical project manager from Iloilo. I turn messy manual operations into working systems, and I have led projects from scoping to deployment for clinics, universities, and local businesses.",
     longBio: [
-      "I design and build <strong class=\"text-primary font-bold\">full-stack web applications</strong> end-to-end, from database architecture and system design to polished, production-ready interfaces. I work across the stack with <span class=\"text-primary font-semibold\">Next.js, TypeScript, and Supabase</span>, and integrate <span class=\"text-primary font-semibold\">AI</span> to build smarter, more capable products. My focus is on delivering work that is both technically solid and visually refined.",
-      "Through <strong class=\"text-primary font-bold\">CDG (Cascade Development Group)</strong>, I provide IT solutions built on clean, thoughtful engineering. I care as much about the experience users feel as the code running behind it. Open to internships, part-time, or full-time opportunities with companies that welcome <em class=\"text-primary not-italic font-semibold\">student status</em>."
+      "I help organizations replace <strong class=\"text-primary font-bold\">slow, manual processes</strong> with systems their teams actually use. I scope the problem with the people who live with it, lead the delivery, and ship something measurable: paper attendance for 700+ students replaced, contractor quotations automated, clinic records that keep working offline.",
+      "Through <strong class=\"text-primary font-bold\">CDG (Cascade Development Group)</strong>, I run client work end to end, from discovery and sprint planning to launch. I use <span class=\"text-primary font-semibold\">AI and modern software</span> where they save time or money, and I care as much about adoption and business outcomes as about the code behind them. Open to internships, part-time, or full-time opportunities with companies that welcome <em class=\"text-primary not-italic font-semibold\">student status</em>."
     ],
-    tags: ["NEXT.JS", "TYPESCRIPT", "AI / ML", "FULL-STACK", "IOT", "STARTUP FOUNDER", "DISTRIBUTED SYSTEMS"],
+    tags: ["PROJECT MANAGEMENT", "STARTUP FOUNDER", "PRODUCT DELIVERY", "APPLIED AI", "AGILE & SCRUM", "CLIENT SOLUTIONS", "NEXT.JS", "TYPESCRIPT"],
     projectsBuilt: "20+",
     services: [
       {
-        name: "Web Platforms",
-        description: "Full-stack products with auth, databases, dashboards, and admin tooling, not just a marketing page.",
+        name: "Process Digitization",
+        description: "Replace paper trails, phone-call orders, and spreadsheets with a system your staff will actually use, scoped around how your team works today.",
       },
       {
-        name: "Mobile Apps",
-        description: "Cross-platform mobile builds that share a backend with your web product instead of forking it.",
+        name: "Business Platforms",
+        description: "Customer, contractor, or staff portals with logins, dashboards, and admin tools that give leadership live visibility into operations.",
       },
       {
-        name: "Websites",
-        description: "Fast, polished marketing and portfolio sites with CMS wiring and real analytics.",
+        name: "Project Management & Delivery",
+        description: "Discovery, sprint planning, and transparent timelines, so a project goes from idea to launch on schedule and on scope.",
       },
       {
-        name: "AI Agents",
-        description: "Task-focused agents that can call tools, follow business rules, and hand off cleanly to a human.",
+        name: "Websites & Online Presence",
+        description: "Fast, polished sites that win trust and bring in clients, with real analytics so you can see what is working.",
       },
       {
-        name: "Voice",
-        description: "Voice-driven interfaces and voice-to-action pipelines: transcription, intent routing, response generation.",
+        name: "AI for Business Workflows",
+        description: "Assistants and automation that take repetitive work off your team, with clear limits and a clean hand-off to a human.",
       },
       {
-        name: "RAG",
-        description: "Retrieval-Augmented Generation over your own documents, with grounded answers and source citations.",
+        name: "Knowledge Search",
+        description: "Let staff and customers ask questions about your own documents and get answers with sources, instead of digging through files.",
       },
       {
         name: "Automated Reporting",
-        description: "Scheduled pipelines that pull from your data sources and drop clean reports into email, Slack, or Sheets.",
+        description: "Reports that build themselves from your data and land in email, Slack, or Sheets on schedule, so decisions stop waiting on manual tallies.",
       },
       {
-        name: "Attendance Systems",
-        description: "QR and role-based attendance platforms, like the one deployed for 700+ Pharmacy students at USA.",
+        name: "Attendance & Records Systems",
+        description: "QR-based and offline-first systems, like the one running for 700+ Pharmacy students at the University of San Agustin.",
       },
     ],
+    // Outcomes first: what changed for the organization, not how it was built.
+    // Kept general on purpose; the case studies hold the specifics.
+    results: [
+      {
+        value: "700+",
+        label: "People served",
+        detail: "Systems I have led are in daily use by hundreds of students, staff, and clinic teams.",
+      },
+      {
+        value: "8",
+        label: "Hackathons in 8 months",
+        detail: "Delivered working products under tight deadlines, with national placements and a Top 8 finish.",
+      },
+      {
+        value: "Paper → software",
+        label: "Manual processes replaced",
+        detail: "Paper and phone-based workflows moved into systems that teams actually adopt.",
+      },
+    ] as { value: string; label: string; detail: string }[],
     links: [
       { name: "GitHub", url: "https://github.com/JustineSalinas" },
       { name: "LinkedIn", url: "https://www.linkedin.com/in/adrian-justin-salinas-a4768b226/" },
@@ -102,7 +121,7 @@ export const portfolioData = {
     },
     quickFacts: {
       status: "IT 3rd Year Level",
-      focus: "Full-Stack Dev, AI Engineering, IoT",
+      focus: "Technical Project Management, Product Delivery, Applied AI",
       lookingFor: "Internships, Part-time, Remote",
       available: "Immediately"
     },
@@ -160,7 +179,7 @@ export const portfolioData = {
    *   }
    *
    * Good people to ask: the Pharmacy Department contact who signed off on
-   * PharmaTrack, the Nan Builders client, an ITSA officer, or a hackathon
+   * PharmaTrack, a CDG client, an ITSA officer, or a hackathon
    * teammate who can speak to how you work under a deadline.
    */
   testimonials: [
@@ -491,79 +510,19 @@ export const portfolioData = {
       logo: "/logos/USALOGO.png"
     }
   ],
-  // Active work, mirrors the pinned/most-recently-pushed repos on
-  // github.com/JustineSalinas. Keep `repo` and `demo` in sync with GitHub.
+  // Active work. `demo` and `repo` are optional; add them once the links are live.
   building: [
     {
-      name: "ITSA Website",
-      logo: "/logos/itsa.png",
-      role: "Project Manager",
-      blurb: "Official site for the IT Student Association of the University of San Agustin, built and shipped with the org's dev team.",
-      demo: "https://itsa-website-psi.vercel.app",
-      repo: "https://github.com/JustineSalinas/ITSA-Website"
+      name: "GovPath",
+      role: "Founder & Developer",
+      blurb: "A guide that helps Iloilo residents find the right office, the documents they need, and what it costs, before they make the trip.",
     },
     {
-      name: "Nan Builders",
-      logo: "/logos/nan-builders.png",
-      blurb: "Supply chain and procurement portal for a construction materials distributor in Iloilo City: contractor quotations, live inventory, and site logistics.",
-      demo: "https://nan-builders.vercel.app",
-      repo: "https://github.com/JustineSalinas/Nan-Builders",
-      slug: "nan-builders",
-      year: "2026",
-      role: "CDG · Full-Stack Developer",
-      // Not a conventional stack list: these are the portal's capability
-      // modules, which is how the client-facing case study frames them.
-      capabilities: ["Next.js", "Quotation Engine", "Logistics Engine", "Inventory Management"],
-      caseStudy: {
-        summary:
-          "A construction materials distributor was running contractor quotes over the phone and tracking stock on paper. The portal turns that into multi-item requests, instant bulk pricing, and live warehouse inventory.",
-        sections: [
-          {
-            heading: "The problem",
-            body: [
-              "A major construction material distributor in Iloilo City relied on manual contractor quotations, phone order calls, and paper inventory tracking.",
-              "The cost was not just admin time. Quotes moving at phone speed and stock levels living on paper meant material delivery delays across active job sites and stock that was uncoordinated between the warehouse and the crews depending on it.",
-            ],
-          },
-          {
-            heading: "What we built",
-            body: [
-              "An integrated supply chain portal. Contractors submit multi-item material requests and get instant bulk pricing estimates back, rather than waiting on a callback.",
-              "From there they can track delivery fulfilment status and view real-time warehouse inventory, so the question \"is it in stock and when does it land on site\" is answered without a phone call.",
-            ],
-          },
-          {
-            heading: "Architecture",
-            body: [
-              "Built on Next.js, organised around three capability modules: a quotation engine for bulk pricing, a logistics engine for fulfilment tracking, and inventory management backing both with live warehouse levels.",
-              "Pricing and stock share the same source of truth, which is what makes an instant quote trustworthy. A quote generated against stale inventory is worse than no quote at all.",
-            ],
-          },
-          {
-            heading: "Measurable impact",
-            body: [
-              "Bulk contractor quotation turnarounds are automated, job sites have live inventory visibility, and the manual order coordination bottleneck is gone.",
-            ],
-          },
-        ],
-      }
+      name: "ClauseGuard",
+      role: "Founder & Developer",
+      blurb: "SaaS contract clause identification and risk flagging for Philippine freelancers and small businesses.",
     },
-    {
-      name: "Tuon",
-      role: "Solo Developer",
-      blurb: "AI study app for Philippine Senior High School and college students, generates flashcards and quizzes from notes with SM-2 spaced repetition.",
-      demo: "https://github.com/JustineSalinas/Tuon",
-      repo: "https://github.com/JustineSalinas/Tuon"
-    },
-    {
-      name: "Famly",
-      logo: "/logos/famly.svg",
-      role: "Solo Developer",
-      blurb: "Collaborative family financial tracker for tuition assessments, savings milestones, debt ledgers, and project proposals.",
-      demo: "https://famly-app.vercel.app",
-      repo: "https://github.com/JustineSalinas/famly-app"
-    }
-  ],
+  ] as { name: string; role?: string; blurb: string; logo?: string; demo?: string; repo?: string }[],
   projects: [
     {
       title: "Usage Metering & Billing Engine",
@@ -787,27 +746,46 @@ export const portfolioData = {
       slug: "marine-ai",
       caseStudy: {
         summary:
-          "Traditional diesel passenger boats in the Philippines run on the skipper's judgement alone. Marine-AI retrofits them with sensors and three AI models that turn that judgement into measurable advice, without replacing the boat.",
+          "Marine-AI is a retrofittable IoT and AI advisory system for traditional diesel passenger boats in the Philippines. Three AI modules read the boat's sensors and converge on one bridge display with a live route and a recommended throttle setting. No new vessel, no engine replacement: it installs onto boats already in service. Built by Team SOLMATE for the National AI Hackathon 2026, Blue Economy / Clean Energy track.",
         sections: [
           {
             heading: "The problem",
             body: [
-              "Fiberglass passenger boats are the backbone of inter-island transport in the Philippines, and almost none of them are instrumented. Fuel burn, engine health, and route choice are decided by feel. The efficient answer is usually a new vessel, which is not an answer at all for an operator running a twenty-year-old hull.",
-              "So the constraint was retrofit-only: whatever we built had to bolt onto boats that already exist.",
+              "A Philippine wooden-hull or fiberglass passenger banca burns diesel its operator cannot measure, on a route nobody costed, behind an engine that gets attention only after it fails. Three consequences follow, and they compound.",
+              "Fuel is the largest controllable cost and it is spent blind. There is no fuel-flow meter on these boats, so the throttle is set by habit, and the gap between the habitual setting and the efficient one is invisible to the person holding the lever.",
+              "Breakdowns are discovered at sea. Maintenance is reactive, so a cooling problem announces itself when the engine is already overheating, on a boat carrying passengers, often out of sight of a wharf.",
+              "Emissions cannot be evidenced. Operators have no record they could show a local government unit, MARINA, or a green-finance lender, so efficiency gains that did happen earn nothing because nobody can prove them.",
+              "None of this is solved by a new vessel. The fleet already exists and will not be replaced, so anything that helps has to retrofit onto boats currently in service.",
             ],
           },
           {
-            heading: "Approach",
+            heading: "The solution",
             body: [
-              "Three sensor systems feed three AI modules running in parallel, each answering a different question, and all three converge on one bridge display so the skipper reads a single screen rather than three dashboards.",
-              "Speed Optimization uses XGBoost exported to ONNX for optimal throttle settings. Route Optimization uses gradient-boosted models over live track data. Predictive Maintenance uses a PCA autoencoder to flag anomalies before they become failures.",
+              "Marine-AI is a retrofit advisory system. Three AI modules run against sensor data and converge on one bridge display, so the skipper reads a single screen instead of three dashboards.",
+              "Speed Optimization learns the fuel penalty of a worn engine and outputs a recommended RPM along with the litres per hour it saves. Route Optimization learns sea state across the strait from 2.5 years of real reanalysis data and outputs a track costed leg by leg, with depth and wave height as hard constraints. Predictive Maintenance learns the engine's own healthy behavior and outputs an anomaly score that names the drifting sensor stream, never a component or a failure date.",
+              "A fourth deliverable, the auditable emissions layer, turns the fuel those modules save into a monthly CO₂-avoided report, measured against the vessel's own prior runs on the same route. It solves the evidence problem with zero extra sensors.",
             ],
           },
           {
-            heading: "The three modules",
+            heading: "The design decision that shapes everything",
             body: [
-              "Speed Optimization runs XGBoost exported to ONNX, producing optimal throttle settings. Route Optimization uses gradient-boosted models over live track data. Predictive Maintenance uses a PCA autoencoder, framed as anomaly detection rather than classification, since a retrofit fleet has no labelled failure history to train against.",
-              "All three converge on one bridge display: live route tracks, throttle guidance, and an auditable CO₂ emissions layer, so the skipper reads a single screen instead of three dashboards.",
+              "The AI predicts and detects. It never decides. The optimiser picks the RPM, the planner picks the track, and a fixed rule table trips the safety cutoffs.",
+              "A language model is used for exactly one thing: rewording the resulting sentence into plain English or Filipino. Its rewrite is discarded if it changes a number or issues an order, and the safety logic is built so it can never hand a cutoff to a model.",
+              "On a boat carrying passengers, that boundary is the whole argument. A mis-specified physics coefficient can be inspected and calibrated against the vessel's own fuel meter. An invisible machine-learning blind spot cannot.",
+            ],
+          },
+          {
+            heading: "Hardware declaration",
+            body: [
+              "No physical hardware was used in this submission. Every telemetry frame comes from a documented sensor simulator that replays public research datasets along a synthetic Philippine short-haul route and overlays live marine forecast data, and every frame is labelled as simulated.",
+              "The simulated sensor set is exactly what a physical retrofit kit would install, so the pipeline from ingest to display is the one that would run on a vessel. What is simulated is the sensing, not the system.",
+            ],
+          },
+          {
+            heading: "Data and models",
+            body: [
+              "Everything was trained by the team and no third-party pretrained weights are shipped. The fuel model uses gas turbine data from a public naval propulsion dataset as a documented proxy for diesel. Weather, wave, and current forecasting was trained on 2.5 years of real open reanalysis and wave-model history, with a deterministic fallback if the trained model is unavailable.",
+              "Anomaly detection combines a robust per-stream statistical check with a linear autoencoder learned from the vessel's own baseline. The plain-language advisory uses Anthropic Claude or Google Gemini for phrasing only, and the smaller Claude model was chosen on purpose because rewording one short sentence does not need a frontier model. Chart geometry comes from public-domain Natural Earth coastline data.",
             ],
           },
           {

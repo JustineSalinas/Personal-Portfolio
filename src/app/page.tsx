@@ -5,17 +5,18 @@ import { Section } from '@/components/profile/Section';
 import { ExperienceList } from '@/components/profile/ExperienceList';
 import { BuildingNow } from '@/components/profile/BuildingNow';
 import { ProjectsPreview } from '@/components/profile/ProjectsPreview';
-import { StackPreview } from '@/components/profile/StackPreview';
-import { ToolsPreview } from '@/components/profile/ToolsPreview';
 import { GithubHeatmap } from '@/components/profile/GithubHeatmap';
 import { HomeFooter } from '@/components/profile/HomeFooter';
+import { portfolioData } from '@/data';
+
+const { results, services } = portfolioData.personal;
 
 /**
  * Home shell: a fixed left sidebar as its own floating card, then a
- * narrow 640px reading column centered in the remaining viewport
- * — directly matching marwieang.com's layout. Sections run top to
- * bottom in his order: hero → Experience → Projects → Stack → GitHub,
- * each a quiet H2 label with the content underneath.
+ * narrow 640px reading column centered in the remaining viewport.
+ * Sections run top to bottom, led by outcomes: hero → Results →
+ * What I do → Experience → Projects → Currently building → GitHub.
+ * The full Stack and Tools lists live on their own pages.
  */
 export default function Home() {
   return (
@@ -24,6 +25,44 @@ export default function Home() {
 
       <div className="mx-auto w-full max-w-[640px] px-6 pb-10 pt-[84px] lg:pl-6 lg:pr-6 lg:pt-10">
         <ProfileHeader />
+
+        <Section id="results" label="Results">
+          <div className="divide-y divide-border">
+            {results.map((r) => (
+              <div key={r.label} className="flex items-baseline gap-5 py-4">
+                <p className="w-[104px] shrink-0 text-[22px] font-medium leading-tight text-primary">
+                  {r.value}
+                </p>
+                <div className="min-w-0">
+                  <p className="text-[15px] font-medium text-primary">{r.label}</p>
+                  <p className="mt-1 text-[14px] leading-relaxed text-secondary">{r.detail}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </Section>
+
+        <Section
+          id="services"
+          label="How I help"
+          action={
+            <Link
+              href="/services"
+              className="text-[14px] font-medium text-muted hover:text-primary"
+            >
+              View all
+            </Link>
+          }
+        >
+          <div className="divide-y divide-border">
+            {services.slice(0, 4).map((s) => (
+              <div key={s.name} className="py-4">
+                <p className="text-[15.5px] font-medium text-primary">{s.name}</p>
+                <p className="mt-1 text-[14.5px] leading-relaxed text-secondary">{s.description}</p>
+              </div>
+            ))}
+          </div>
+        </Section>
 
         <Section id="experience" label="Experience">
           <ExperienceList limit={2} />
@@ -43,25 +82,6 @@ export default function Home() {
 
         <Section id="building" label="Currently building">
           <BuildingNow />
-        </Section>
-
-        <Section id="tools" label="Tools I use">
-          <ToolsPreview />
-        </Section>
-
-        <Section
-          id="stack"
-          label="Stack"
-          action={
-            <Link
-              href="/stack"
-              className="text-[14px] font-medium text-muted hover:text-primary"
-            >
-              View all
-            </Link>
-          }
-        >
-          <StackPreview />
         </Section>
 
         <GithubHeatmap />

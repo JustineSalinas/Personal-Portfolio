@@ -22,12 +22,14 @@ export const SmoothScroll = () => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (coarse || reduced) return;
 
+    // Lerp-based easing: each frame closes a fixed fraction of the remaining
+    // distance, so the page tracks the wheel closely and only softens the
+    // edges of each notch. A duration-based curve made the page glide and
+    // overshoot the input, which is what felt like "too much".
     const lenis = new Lenis({
-      duration: 0.9,
-      // Exponential ease-out: quick to respond, settles without floating.
-      easing: (t: number) => 1 - Math.pow(1 - t, 3),
-      wheelMultiplier: 1,
-      touchMultiplier: 1.6,
+      lerp: 0.2,
+      wheelMultiplier: 0.9,
+      touchMultiplier: 1,
     });
 
     // CSS smooth-scroll would compete with Lenis for the scroll position.
@@ -58,7 +60,7 @@ export const SmoothScroll = () => {
       if (target === null) return;
 
       e.preventDefault();
-      lenis.scrollTo(target as HTMLElement | number, { offset: -24, duration: 1.1 });
+      lenis.scrollTo(target as HTMLElement | number, { offset: -24, duration: 0.8 });
     };
 
     document.addEventListener('click', onAnchorClick);

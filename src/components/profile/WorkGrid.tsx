@@ -20,7 +20,7 @@ export const ProjectRow = ({ project }: { project: Project }) => {
   const external = !study;
   const tag =
     ('badge' in project ? (project.badge as string | undefined) : undefined) ??
-    project.techStack[0];
+    project.year;
 
   const body = (
     <>

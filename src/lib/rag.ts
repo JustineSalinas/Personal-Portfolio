@@ -157,20 +157,14 @@ const buildCorpus = (): Chunk[] => {
   });
 
   building.forEach((item, i) => {
-    const role = 'role' in item ? ` Adrian's role: ${item.role}.` : '';
-    const cs = 'caseStudy' in item ? item.caseStudy : undefined;
-    const slug = 'slug' in item ? item.slug : undefined;
-    const study =
-      cs && slug
-        ? ` Full case study at /work/${slug}: ${cs.summary} ${cs.sections
-            .map((sec) => `${sec.heading}: ${sec.body.join(' ')}`)
-            .join(' ')}`
-        : '';
+    const role = item.role ? ` Adrian's role: ${item.role}.` : '';
+    const live = item.demo ? ` Live at ${item.demo}.` : '';
+    const source = item.repo ? ` Source at ${item.repo}.` : '';
     chunks.push({
       id: `building-${i}`,
       section: 'Currently building',
       title: item.name,
-      text: `${item.name} is a project Adrian is actively building right now.${role} ${item.blurb} Live at ${item.demo}. Source at ${item.repo}.${study}`,
+      text: `${item.name} is a project Adrian is actively building right now.${role} ${item.blurb}${live}${source}`,
     });
   });
 

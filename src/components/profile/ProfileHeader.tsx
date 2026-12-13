@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FileText, ArrowDown, Instagram, Linkedin, Facebook, Mail } from 'lucide-react';
+import { FileText, Instagram, Linkedin, Facebook, Mail } from 'lucide-react';
 import { portfolioData } from '@/data';
 import { ResumeModal } from './ResumeModal';
 
@@ -43,9 +43,9 @@ export const ProfileHeader = () => {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   const stats: { value: string; label: string }[] = [
-    { value: personal.projectsBuilt, label: 'Projects built' },
-    { value: '2x', label: 'National hackathon wins' },
-    { value: '1+ yr', label: 'Shipping software' },
+    { value: '8', label: 'Hackathons in 8 months' },
+    { value: '2x', label: 'National hackathon podiums' },
+    { value: personal.projectsBuilt, label: 'Projects delivered' },
   ];
 
   return (
@@ -108,36 +108,18 @@ export const ProfileHeader = () => {
         </div>
 
         <h1 className="mt-6 text-[28px] font-medium leading-[1.2] tracking-[-0.01em] text-primary [grid-area:headline] sm:mt-0 sm:self-center sm:text-[31px]">
-          Building full-stack products and applied AI systems.
+          Building software that solves real problems for real organizations.
         </h1>
       </div>
 
-      {/* Bio, with soft fade at the bottom like his */}
-      <div className="relative mt-6">
-        <p className="text-[16px] leading-[1.75] text-secondary">
-          I design and ship end-to-end software, from scalable backends to polished front-ends. {personal.projectsBuilt} projects built so far, including a
-          2x National Hackathon Winner Awardee record. I run{' '}
-          <Link href="/about" className="font-medium text-primary underline-offset-4 hover:underline">
-            Cascade Development Group
-          </Link>
-          , an IT solutions startup in Iloilo, with a focused path in applied AI,
-          from building data pipelines to shipping production AI systems. Open to internships,
-          part-time, and remote roles.
-        </p>
-        {/* Bottom fade — matches his "excerpt with More about me ↓" treatment. */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-b from-transparent to-background"
-        />
-      </div>
-
-      <Link
-        href="/about"
-        className="group mt-2 inline-flex items-center gap-1.5 text-[14.5px] font-medium text-primary transition-colors hover:text-muted"
-      >
-        <ArrowDown size={14} strokeWidth={1.75} className="transition-transform group-hover:translate-y-0.5" />
-        More about me
-      </Link>
+      <p className="mt-6 text-[16px] leading-[1.75] text-secondary">
+        Every industry runs on something broken that everyone has learned to tolerate. I rethink
+        it from first principles and build what replaces it. Not better. Different. I run{' '}
+        <Link href="/about" className="font-medium text-primary underline-offset-4 hover:underline">
+          Cascade Development Group
+        </Link>
+        , and I&apos;m open to internships, part-time, and remote roles.
+      </p>
 
       {/* Divider */}
       <div className="mt-8 border-t border-border" />
@@ -147,10 +129,13 @@ export const ProfileHeader = () => {
         <span className="text-[14px] text-muted">Current focus</span>
         <span className="flex h-8 items-center gap-2 rounded-full bg-primary px-3.5 text-[14px] font-medium text-background">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          AI engineering
+          Project management
         </span>
         <span className="flex h-8 items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary">
-          Technical PM
+          Product delivery
+        </span>
+        <span className="flex h-8 items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary">
+          Applied AI
         </span>
       </div>
 

@@ -10,9 +10,7 @@ import { PageFrame } from '@/components/profile/SubPageShell';
 import { Tag } from '@/components/profile/Section';
 
 /**
- * Case studies come from two lists — shipped `projects` and active `building`
- * work — because a written study belongs to the work, not to whichever section
- * happens to display it. Both are normalised to one shape here.
+ * Case studies come from `projects`, normalised to one shape here.
  */
 interface Study {
   slug: string;
@@ -54,23 +52,7 @@ const fromProjects: Study[] = portfolioData.projects.flatMap((p) =>
     : []
 );
 
-const fromBuilding: Study[] = portfolioData.building.flatMap((b) =>
-  'caseStudy' in b && b.caseStudy && 'slug' in b
-    ? [{
-        slug: b.slug as string,
-        title: b.name,
-        year: 'year' in b ? (b.year as string) : '',
-        role: 'role' in b ? (b.role as string) : '',
-        tech: 'capabilities' in b ? (b.capabilities as string[]) : [],
-        cover: null,
-        demo: b.demo,
-        repo: b.repo,
-        caseStudy: b.caseStudy,
-      }]
-    : []
-);
-
-const studies: Study[] = [...fromProjects, ...fromBuilding];
+const studies: Study[] = fromProjects;
 
 export function generateStaticParams() {
   return studies.map((p) => ({ slug: p.slug }));

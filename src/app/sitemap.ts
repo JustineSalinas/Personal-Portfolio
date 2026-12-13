@@ -3,7 +3,7 @@ import { portfolioData } from '@/data';
 
 const SITE = 'https://ajsalinas.vercel.app';
 
-const caseStudies = [...portfolioData.projects, ...portfolioData.building].filter(
+const caseStudies = portfolioData.projects.filter(
   (p) => 'slug' in p && 'caseStudy' in p
 );
 

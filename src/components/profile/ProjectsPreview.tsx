@@ -58,11 +58,5 @@ const Group = ({
 
 export const ProjectsPreview = () => {
   const caseStudies = portfolioData.projects.filter((p) => 'caseStudy' in p && p.caseStudy);
-  const other = portfolioData.projects.filter((p) => !('caseStudy' in p && p.caseStudy));
-  return (
-    <div className="flex flex-col gap-10">
-      <Group title="Case studies" href="/projects" items={caseStudies} />
-      <Group title="Other projects" href="/projects" items={other} />
-    </div>
-  );
+  return <Group title="Case studies" href="/projects" items={caseStudies} />;
 };
