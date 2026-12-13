@@ -97,7 +97,7 @@ const NavLink = ({
       {label}
     </span>
     {count !== undefined && (
-      <span className="text-[12px] font-medium text-muted-2 transition-colors duration-200 group-hover:text-primary">
+      <span className={`text-[12px] font-medium transition-colors duration-200 group-hover:text-primary ${current ? 'text-secondary' : 'text-muted-2'}`}>
         {count}
       </span>
     )}
