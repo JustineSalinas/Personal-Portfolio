@@ -19,6 +19,10 @@ const dmMono = DM_Mono({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#fcfcfb' },
+    { media: '(prefers-color-scheme: dark)', color: '#111113' },
+  ],
 };
 
 export const metadata: Metadata = {
