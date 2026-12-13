@@ -59,7 +59,7 @@ export const RecentActivity = () => (
                         href={item.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-primary hover:text-muted"
+                        className="inline-flex min-h-6 items-center gap-1 text-primary hover:text-muted"
                       >
                         Try the beta
                         <ArrowUpRight size={14} />
