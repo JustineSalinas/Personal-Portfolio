@@ -125,7 +125,9 @@ export const HackathonOverviewModal: React.FC<HackathonOverviewModalProps> = ({
         <div data-lenis-prevent className="flex-1 overflow-y-auto overscroll-contain px-5 py-5">
           <dl className="grid grid-cols-2 gap-x-4 gap-y-2 rounded-xl border border-border bg-surface/40 px-4 py-3 text-[14px]">
             <dt className="text-muted">Role</dt>
-            <dd className="text-secondary">{project.role}</dd>
+            <dd className="text-secondary">
+              {'roles' in project && project.roles ? project.roles.join(' · ') : project.role}
+            </dd>
             <dt className="text-muted">Year</dt>
             <dd className="text-secondary">{project.year}</dd>
           </dl>

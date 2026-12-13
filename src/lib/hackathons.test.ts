@@ -31,8 +31,13 @@ describe('hackathons', () => {
     const starts = hackathons.flatMap((h) => ('startDate' in h && h.startDate ? [h.startDate] : []));
     expect(starts.length).toBeGreaterThan(1);
     expect(starts).toEqual([...starts].sort((a, b) => b.localeCompare(a)));
-    expect(hackathons[0].title).toBe('Gilayon (Meta Model Integrations)');
-    expect(hackathons[1].title).toBe('Gilayon');
+    // Orchestrate and GovPath share a start date, so file order breaks the tie.
+    expect(hackathons.slice(0, 4).map((h) => h.title)).toEqual([
+      'Orchestrate',
+      'GovPath',
+      'Basa (Meta Model Integrations)',
+      'Gilayon',
+    ]);
   });
 
   it('tells events and projects apart', () => {

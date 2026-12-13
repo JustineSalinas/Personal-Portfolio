@@ -28,7 +28,7 @@ export default function ServicesPage() {
       {/* CDG — the umbrella this work is delivered under. Pinned above the
           offering list so visitors can go straight to the company site. */}
       <a
-        href="https://cdg-official.vercel.app"
+        href="https://cdgsolutions.dev"
         target="_blank"
         rel="noopener noreferrer"
         className="group flex items-start gap-4 rounded-xl border border-border bg-surface/40 p-5 transition-colors hover:bg-surface"

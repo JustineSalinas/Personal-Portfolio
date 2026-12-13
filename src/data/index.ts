@@ -14,8 +14,8 @@ export const portfolioData = {
     projectsBuilt: "20+",
     services: [
       {
-        name: "Process Digitization",
-        description: "Replace paper trails, phone-call orders, and spreadsheets with a system your staff will actually use, scoped around how your team works today.",
+        name: "Custom Software",
+        description: "Software built around how your organization actually works, designed to be simple enough that people use it from day one.",
       },
       {
         name: "Business Platforms",
@@ -60,9 +60,9 @@ export const portfolioData = {
         detail: "Delivered working products under tight deadlines, with national placements and a Top 8 finish.",
       },
       {
-        value: "Paper → software",
-        label: "Manual processes replaced",
-        detail: "Paper and phone-based workflows moved into systems that teams actually adopt.",
+        value: "20+",
+        label: "Projects delivered",
+        detail: "From client platforms to hackathon builds, shipped end to end and put in front of real users.",
       },
     ] as { value: string; label: string; detail: string }[],
     links: [
@@ -70,7 +70,7 @@ export const portfolioData = {
       { name: "LinkedIn", url: "https://www.linkedin.com/in/adrian-justin-salinas-a4768b226/" },
       { name: "Facebook", url: "https://www.facebook.com/profile.php?id=100067117067492" },
       { name: "Instagram", url: "https://www.instagram.com/a.jsalinas/" },
-      { name: "Cascade Development Group", url: "https://cdg-official.vercel.app" },
+      { name: "Cascade Development Group", url: "https://cdgsolutions.dev" },
       { name: "WhatsApp", url: "https://wa.me/639612547821" },
       { name: "Email", url: "mailto:ajsalinas005@gmail.com" },
       { name: "Resume (PDF)", url: "/ajsalinas-resume.pdf" }
@@ -112,10 +112,11 @@ export const portfolioData = {
         "Top 70, Stellar APAC Hackathon 2026 (Remote), Project Manager & Smart Contract Developer on SplitRails, a collaborative expense-splitting and Stellar escrow platform",
       ],
       worldwide: [
-        "Meta Global AI Developer Hackathon by Meta and Cerebral Valley, Oct 27, 1:00 AM – Nov 5, 10:00 AM, 2026 (Remote), Gilayon (Meta Model Integrations)",
+        "Meta Global AI Developer Hackathon by Meta and Cerebral Valley, Oct 27, 1:00 AM – Nov 5, 10:00 AM, 2026 (Remote), Basa (Meta Model Integrations)",
         "IBM Bob 2.0 Global Online Hackathon, Sep 25–27, 2026 (Remote), built Repo Autopsy, a tool that scores public GitHub repositories for new-contributor onboarding",
       ],
       local: [
+        "Code 99: CSS Hackathon 2026 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
         "Hack Iloilo 2026 (the 2026 Iloilo Province Startup Hackathon), Top 8 Finalist out of 45 entries, Oct 14–16, 2026, Team KasCoders (as team lead, who developed and trained the Tesseract and Qwen OCR models and handled system architecture and business scalability), pitched Gilayon, an offline-first clinic records system validated on-site with the Hospital Management Officer of the Province of Iloilo",
       ],
     },
@@ -266,7 +267,7 @@ export const portfolioData = {
       bullets: [
         "IT solutions startup delivering web development, database architecture, and technical consulting to clients across the Visayas, collaborating with a team across the full business lifecycle from scoping to deployment.",
         "Architected and shipped end-to-end client solutions using Next.js, TypeScript, Supabase, and Vercel, owning the complete stack from schema design and REST API development to polished front-end interfaces.",
-        "Designed and maintained the official CDG platform (cdg-official.vercel.app) serving as a live product portfolio and active client acquisition channel.",
+        "Designed and maintained the official CDG platform (cdgsolutions.dev) serving as a live product portfolio and active client acquisition channel.",
         "Established structured project management workflows using Notion and GitHub enabling sprint-based delivery cycles and transparent timelines across client engagements."
       ]
     },
@@ -514,7 +515,8 @@ export const portfolioData = {
   building: [
     {
       name: "GovPath",
-      role: "Founder & Developer",
+      role: "Frontend Developer",
+      demo: "https://govpath-tau.vercel.app",
       blurb: "A guide that helps Iloilo residents find the right office, the documents they need, and what it costs, before they make the trip.",
     },
     {
@@ -524,6 +526,23 @@ export const portfolioData = {
     },
   ] as { name: string; role?: string; blurb: string; logo?: string; demo?: string; repo?: string }[],
   projects: [
+    {
+      title: "GovPath",
+      oneLiner: "Civic-tech guide to the right government office, documents, and fees in Iloilo City",
+      year: "2026",
+      dates: "Dec 12, 2026",
+      startDate: "2026-12-12",
+      role: "Frontend Developer",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["Frontend Developer", "Chat Interface", "Map Interface", "Pitcher"],
+      description: "GovPath is a civic-tech guide that helps Iloilo City residents find the right government office, the documents to bring, and what it costs, before they make the trip. It is in beta, and the team plans to keep building it. Built for the Code 99: CSS Hackathon (Smart Cities and Civic Tech) with Earl Nengasca, Aziel Misola, Kervin Sarmiento, and Matthew Tabat. I worked on the frontend, including the chat and map interface.",
+      problem: "Getting a government document in Iloilo often takes a second or third trip, because requirements, fees, and office locations are scattered across different sources.",
+      solution: "Answers questions in English, Filipino, and Hiligaynon across 15 core services, including PSA, NBI, LTO, SSS, passport, business permit, and barangay certification. It maps offices, including about 180 barangay halls, with route guidance, shows the source and last-verified date for each answer, and saves checklists for signed-in users. It does not generate answers with a language model: it searches hand-verified service records and returns the matching record as written, so it can't invent a fee or requirement, and it says so when it isn't confident.",
+      techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "BM25 Search", "Vercel"],
+      demo: "https://govpath-tau.vercel.app",
+      badge: "CODE 99: CSS HACKATHON 2026",
+      placement: "Top 13 out of 24 teams",
+    },
     {
       title: "Usage Metering & Billing Engine",
       oneLiner: "Multi-tenant usage metering, quota enforcement, and Stripe billing, safe under retries and replayed webhooks",
@@ -633,12 +652,14 @@ export const portfolioData = {
       },
     },
     {
-      title: "Gilayon (Meta Model Integrations)",
+      title: "Basa (Meta Model Integrations)",
       oneLiner: "Offline-first clinic records and document parsing powered by Meta Llama model integrations",
       year: "2026",
       dates: "Oct 27, 1:00 AM – Nov 5, 10:00 AM (Remote)",
       startDate: "2026-10-27",
       role: "AI Engineer & Full-Stack Developer",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["AI Engineer", "Full-Stack Developer"],
       description: "Advanced edition of Gilayon developed for the Meta Global AI Developer Hackathon organized by Meta and Cerebral Valley. Focuses on integrating Meta Llama open-weights models into the offline-first clinic architecture for medical document parsing, intelligent record indexing, and on-premise clinical workflow assistance.",
       problem: "Healthcare facilities in low-connectivity areas need intelligent clinical document parsing and automated summaries without compromising patient privacy or relying on continuous cloud access.",
       solution: "Integrated Meta's open-weights models into the Gilayon platform to digitize paper folders, extract structured medical data, and support healthcare workers with offline AI intelligence.",
@@ -656,6 +677,8 @@ export const portfolioData = {
       startDate: "2026-10-14",
       award: "8th Place",
       role: "Team KasCoders · Team Lead",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["Team Lead", "Pitcher", "OCR Model Training", "System Architecture", "Business Scalability"],
       description: "Gilayon is an offline-first clinic records system, pitched by Team KasCoders at Hack Iloilo 2026, the 2026 Iloilo Province Startup Hackathon, held Oct 14 to 16 at the Regional iHub, ISAT University. Validated on-site with the Hospital Management Officer of the Province of Iloilo, it took the team into the Top 8 out of 45 entries.",
       problem: "HMO clinics lose time every day to misfiled paper folders, buried allergy histories, handwritten prescriptions, and manual end-of-day tallies.",
       solution: "One visit connects the receptionist, nurse and doctor. Notes, prescriptions and scans save locally before syncing to the clinic server, local AI digitizes old paper folders offline, and wrong entries are corrected or voided, never deleted.",
@@ -679,7 +702,7 @@ export const portfolioData = {
           {
             heading: "My role",
             body: [
-              "I was the team lead for Team KasCoders. I developed and trained the Tesseract and Qwen models behind the OCR, and handled the system architecture and the business scalability side of the project.",
+              "I was the team lead for Team KasCoders and pitched Gilayon to the judges. I developed and trained the Tesseract and Qwen models behind the OCR, and handled the system architecture and the business scalability side of the project.",
             ],
           },
           {
@@ -722,6 +745,8 @@ export const portfolioData = {
       dates: "Sep 25–27, 2026 (Remote)",
       startDate: "2026-09-25",
       role: "Solo Developer",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["Solo Developer"],
       description: "Analyzes a public GitHub repository and produces an onboarding report: where a new contributor should start, what is risky to change, and how well the documentation matches the code. Three stages (documentation drift detection, blast-radius ranking over the import graph, and a 0 to 100 trust score) run against the GitHub API with no clone required. Built during the IBM Bob 2.0 Global Online Hackathon, with IBM Bob as the AI coding assistant.",
       problem: "Joining an unfamiliar codebase is expensive: documentation goes stale, and TODO comments give no sense of which changes will break the most.",
       solution: "Paste a GitHub URL and get a scored, ranked report in seconds. It checks the README against the code, ranks tasks by how many modules they touch, and assigns a Ready, Needs care, or Risky onboarding band.",
@@ -737,6 +762,8 @@ export const portfolioData = {
       oneLiner: "Retrofittable IoT & AI advisory system for passenger boats",
       year: "2026",
       role: "Team SOLMATE · AI Engineer / Full Stack",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["AI Engineer", "Full-Stack Developer", "Pitcher"],
       description: "A retrofittable IoT and AI advisory system for traditional diesel fiberglass passenger boats in the Philippines. Three sensor systems feed parallel AI modules: Speed Optimization (XGBoost/ONNX), Route Optimization (gradient-boosted models), and Predictive Maintenance (PCA autoencoder), converging on a single bridge display showing live route tracks, optimal throttle settings, and an auditable CO₂ emissions layer.",
       problem: "Fiberglass passenger boats carry inter-island transport across the Philippines and are almost entirely uninstrumented: fuel burn, engine health, and route choice are decided by feel. Replacing the fleet wasn't realistic, so the fix had to retrofit onto boats that already exist.",
       solution: "Three sensor systems feed three parallel AI modules: XGBoost/ONNX speed optimization, gradient-boosted route optimization, and PCA-autoencoder predictive maintenance, converging on one bridge display with live route tracks, throttle guidance, and an auditable CO₂ emissions layer.",
@@ -809,6 +836,8 @@ export const portfolioData = {
       oneLiner: "Collaborative expense-splitting & Stellar escrow platform",
       year: "2026",
       role: "Project Manager & Smart Contract Developer",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["Project Manager", "Smart Contract Developer"],
       description: "A collaborative expense-splitting and invoice management platform integrated with smart-contract escrows. Built for the Stellar APAC Hackathon, utilizing the Stellar testnet and USDC. Features transparent on-chain verification, a general ledger (GL) export system for accounting tools, real-time activity tracking, and a multi-step escrow split creator.",
       problem: "Group expenses and shared invoices are usually settled on trust, with no audit trail, and no guarantee the money set aside for a shared bill actually gets paid out.",
       solution: "A collaborative expense-splitting and invoice platform with smart-contract escrows on the Stellar testnet, transparent on-chain verification, a GL export for accounting tools, real-time activity tracking, and a multi-step escrow split creator.",
@@ -876,6 +905,8 @@ export const portfolioData = {
       oneLiner: "Financial & telemetry dashboard for E-Bangka",
       year: "2026",
       role: "AI Engineer / Full Stack",
+      // Every role held at this hackathon, shown on the Hackathons timeline.
+      roles: ["AI Engineer", "Full-Stack Developer"],
       description: "A web-based financial and telemetry dashboard acting as the digital brain for the E-Bangka. Built in under 3 days for the Nexus Philippines Hackathon 2026, integrating real-time IoT feeds and geospatial mapping to bridge hardware data with capital planning.",
       problem: "The E-Bangka's IoT telemetry lived apart from the financial and capital-planning side, with no single view bridging live hardware data and cost decisions.",
       solution: "A web-based financial and telemetry dashboard built in under 3 days for the Nexus Philippines Hackathon, integrating real-time IoT feeds and geospatial mapping into one operating view.",
@@ -933,7 +964,17 @@ export const portfolioData = {
    * `projects` (and the Projects page). Only facts that are known go here;
    * add dates, a role, a one-liner, or photos as they become available.
    */
-  hackathonEvents: [] as {
+  hackathonEvents: [
+    {
+      title: "Orchestrate",
+      year: "2026",
+      badge: "HACKERRANK ORCHESTRATE DECEMBER 2026 EDITION",
+      placement: "Placement pending",
+      dates: "Dec 12–13, 2026 (Remote)",
+      startDate: "2026-12-12",
+      oneLiner: "Built an AI agent to optimize marketing campaign budget allocation across 500 cases.",
+    },
+  ] as {
     title: string;
     year: string;
     ongoing?: boolean;
@@ -943,6 +984,7 @@ export const portfolioData = {
     startDate?: string;
     award?: string;
     role?: string;
+    roles?: string[];
     oneLiner?: string;
     awardImages?: string[];
   }[],

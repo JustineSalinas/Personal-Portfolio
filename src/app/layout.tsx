@@ -70,7 +70,7 @@ const jsonLd = {
   worksFor: {
     '@type': 'Organization',
     name: 'Cascade Development Group',
-    url: 'https://cdg-official.vercel.app',
+    url: 'https://cdgsolutions.dev',
   },
   sameAs: [
     portfolioData.personal.contact.github,
