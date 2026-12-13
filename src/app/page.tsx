@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Sidebar } from '@/components/profile/Sidebar';
 import { ProfileHeader } from '@/components/profile/ProfileHeader';
+import { RecentActivity } from '@/components/profile/RecentActivity';
 import { Section } from '@/components/profile/Section';
 import { ExperienceList } from '@/components/profile/ExperienceList';
 import { BuildingNow } from '@/components/profile/BuildingNow';
@@ -14,7 +15,7 @@ const { results, services } = portfolioData.personal;
 /**
  * Home shell: a fixed left sidebar as its own floating card, then a
  * narrow 640px reading column centered in the remaining viewport.
- * Sections run top to bottom, led by outcomes: hero → Results →
+ * Sections run top to bottom, led by outcomes: hero → Recent activity → Results →
  * What I do → Experience → Projects → Currently building → GitHub.
  * The full Stack and Tools lists live on their own pages.
  */
@@ -25,6 +26,10 @@ export default function Home() {
 
       <div className="mx-auto w-full max-w-[640px] px-6 pb-10 pt-[84px] lg:pl-6 lg:pr-6 lg:pt-10">
         <ProfileHeader />
+
+        <Section id="recent" label="Recent activity">
+          <RecentActivity />
+        </Section>
 
         <Section id="results" label="Results">
           <div className="divide-y divide-border">

@@ -116,7 +116,7 @@ export const portfolioData = {
         "IBM Bob 2.0 Global Online Hackathon, Sep 25–27, 2026 (Remote), built Repo Autopsy, a tool that scores public GitHub repositories for new-contributor onboarding",
       ],
       local: [
-        "Code 99: CSS Hackathon 2026 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
+        "Code 99: CSS Hackathon 2027 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
         "Hack Iloilo 2026 (the 2026 Iloilo Province Startup Hackathon), Top 8 Finalist out of 45 entries, Oct 14–16, 2026, Team KasCoders (as team lead, who developed and trained the Tesseract and Qwen OCR models and handled system architecture and business scalability), pitched Gilayon, an offline-first clinic records system validated on-site with the Hospital Management Officer of the Province of Iloilo",
       ],
     },
@@ -137,6 +137,52 @@ export const portfolioData = {
       resumeFile: "/ajsalinas-resume.pdf"
     }
   },
+  // Latest happenings, shown near the top of the home page. Newest first.
+  recentActivity: [
+    {
+      date: "Dec 12, 2026",
+      title: "Code 99: CSS Hackathon 2027 @ Central Philippine University",
+      quote:
+        "I believe the best products come from people who love a problem enough to stay with it, even after the finish line.",
+      body:
+        "For us, that problem is simple: too many Ilonggos lose time and money on wrong trips and missing documents just to get a government document. That's why our team built GovPath, a guide that helps Iloilo residents find the right office, the documents they need, and what it costs, before they make the trip.",
+      image: "/activity/code99-pitch.jpg",
+      imageAlt: "Adrian pitching GovPath on stage at the Code 99: CSS Hackathon",
+      credit: "Photo: The Cipher Publication, via James Gabriel Salazar",
+      // The product the talk was about, shown in a browser frame under the photo.
+      demo: "https://govpath-tau.vercel.app",
+      screenshots: [
+        {
+          src: "/activity/govpath-landing.png",
+          alt: "GovPath landing page: Know what to bring, what to pay, and where to go",
+          label: "Landing page",
+          width: 1893,
+          height: 888,
+        },
+        {
+          src: "/activity/govpath-chat.png",
+          alt: "GovPath chat dashboard asking what you need to get done",
+          label: "Chat dashboard",
+          width: 1913,
+          height: 887,
+        },
+      ],
+      href: "/hackathons",
+      linkLabel: "See all hackathons",
+    },
+  ] as {
+    date: string;
+    title: string;
+    quote: string;
+    body: string;
+    image: string;
+    imageAlt: string;
+    credit?: string;
+    screenshots?: { src: string; alt: string; label: string; width: number; height: number }[];
+    demo?: string;
+    href: string;
+    linkLabel: string;
+  }[],
   // Community and organisational roles, shown between the bio and experience.
   leadership: [
     {
@@ -540,7 +586,7 @@ export const portfolioData = {
       solution: "Answers questions in English, Filipino, and Hiligaynon across 15 core services, including PSA, NBI, LTO, SSS, passport, business permit, and barangay certification. It maps offices, including about 180 barangay halls, with route guidance, shows the source and last-verified date for each answer, and saves checklists for signed-in users. It does not generate answers with a language model: it searches hand-verified service records and returns the matching record as written, so it can't invent a fee or requirement, and it says so when it isn't confident.",
       techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "BM25 Search", "Vercel"],
       demo: "https://govpath-tau.vercel.app",
-      badge: "CODE 99: CSS HACKATHON 2026",
+      badge: "CODE 99: CSS HACKATHON 2027",
       placement: "Top 13 out of 24 teams",
     },
     {
