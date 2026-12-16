@@ -15,7 +15,6 @@ Personal portfolio built with Next.js 16 (App Router), TypeScript, and Tailwind 
 - **Next.js 16 (App Router)**, **React 18**, **TypeScript**
 - **Tailwind CSS 3**, **lucide-react** icons, **Framer Motion**, **Lenis**
 - **next-themes** for light and dark
-- **Resend** for the contact form
 - **Vercel AI SDK** (`ai`, `@ai-sdk/google`) for the chat route
 
 ## Project structure
