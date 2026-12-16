@@ -59,6 +59,10 @@ npm run dev
 | `npm run lint` | ESLint |
 | `npm test` | Vitest: contact link, data integrity, chatbot retrieval, and hackathon list tests |
 
+## Continuous integration
+
+GitHub Actions (`.github/workflows/ci.yml`) runs the type-check, lint, and tests on every push to `main` and on pull requests.
+
 ## Deployment
 
 Deployed on [Vercel](https://vercel.com). Set the environment variables above for the Production environment before deploying, and redeploy after changing them.
