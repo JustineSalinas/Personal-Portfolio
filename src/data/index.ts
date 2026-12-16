@@ -173,6 +173,8 @@ export const portfolioData = {
     },
   ] as {
     date: string;
+    /** Machine-readable date for the <time> element. */
+    isoDate: string;
     title: string;
     quote: string;
     body: string;
