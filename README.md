@@ -25,7 +25,7 @@ Personal portfolio built with Next.js 16 (App Router), TypeScript, and Tailwind 
   - `api/github/`: reads the contribution calendar. Revalidates every 60s.
   - `work/[slug]/`: case-study pages.
 - `src/components/profile/`: the live page components (`Sidebar` with its mobile menu, `ProfileHeader`, `RecentActivity`, `ExperienceTable`, `StackChips`, `BuildingNow`, `HackathonTimeline`, `GithubHeatmap`, and so on).
-- `src/lib/`: shared helpers (`rag.ts`, `hackathons.ts`, `utils.ts`).
+- `src/lib/`: shared helpers (`rag.ts`, `hackathons.ts`, `contact.ts`, `utils.ts`).
 - `src/app/globals.css`: color tokens (light and dark) and the few custom animations.
 - `public/`: images, logos, and the resume PDF.
 
