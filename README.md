@@ -46,11 +46,6 @@ npm run dev
 
 `.env.example` lists every name. Real values go in `.env.local`, which git ignores.
 
-### Resend setup
-
-1. **Quick test:** create a free API key at [resend.com](https://resend.com), set `RESEND_API_KEY` in `.env.local`, and keep `CONTACT_FROM_EMAIL=Adrian Salinas <onboarding@resend.dev>`.
-2. **Production:** add a custom domain, verify it in the Resend dashboard (DNS records), then set `CONTACT_FROM_EMAIL=Adrian Salinas <hello@yourdomain.com>` in the host's environment variables.
-
 > **Model pinning:** the chat route pins a specific Gemini model. Google retires models often, so check the [ListModels endpoint](https://generativelanguage.googleapis.com/v1beta/models) before changing it.
 
 ## Scripts
