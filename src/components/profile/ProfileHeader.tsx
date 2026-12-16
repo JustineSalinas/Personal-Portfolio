@@ -158,7 +158,7 @@ export const ProfileHeader = () => {
         ))}
       </div>
 
-      <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />
+      {isResumeOpen && <ResumeModal isOpen onClose={() => setIsResumeOpen(false)} />}
     </div>
   );
 };

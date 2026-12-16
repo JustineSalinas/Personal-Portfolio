@@ -108,7 +108,7 @@ export const HackathonList = () => {
         );
       })}
 
-      <HackathonOverviewModal project={selected} onClose={() => setSelected(null)} />
+      {selected && <HackathonOverviewModal project={selected} onClose={() => setSelected(null)} />}
     </div>
   );
 };
