@@ -55,6 +55,7 @@ npm run dev
 | `npm run dev` | Development server |
 | `npm run build` | Production build |
 | `npm start` | Serve the production build |
+| `npm run typecheck` | TypeScript type-check without emitting files |
 | `npm run lint` | ESLint |
 | `npm test` | Vitest: contact link, data integrity, chatbot retrieval, and hackathon list tests |
 
