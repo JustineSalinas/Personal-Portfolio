@@ -6,7 +6,7 @@ Personal portfolio built with Next.js 16 (App Router), TypeScript, and Tailwind 
 
 - A fixed floating sidebar with grouped navigation and live item counts (Explore, Work with me, Portfolio). On phones and tablets it becomes a slim top bar with a slide-in menu.
 - A centered 640px reading column. Light by default, with a dark toggle.
-- **Home:** hero, Experience, Projects, Currently building, Tools I use, Stack, GitHub heatmap.
+- **Home:** hero, Recent activity, Results, How I help, Experience, Stack, Currently building, GitHub heatmap.
 - **Pages:** About (photo carousel), Projects, Hackathons (timeline and details), Stack, Certifications, Recommendations, Affiliations, Resources, Gear, Links, Services, and a case study per project at `/work/[slug]`.
 - A Contact popup (sidebar, mobile menu, and case-study pages), a "Ships this month" widget, and Lenis smooth scrolling (off for touch devices and reduced-motion users).
 
