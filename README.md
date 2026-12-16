@@ -21,7 +21,6 @@ Personal portfolio built with Next.js 16 (App Router), TypeScript, and Tailwind 
 
 - `src/data/index.ts`: **single source of truth** for bio, experience, projects, hackathons, stack, tools, links, services, certifications. Edit here to change content.
 - `src/app/`: App Router pages and API routes.
-  - `api/contact/`: contact form handler, sends through [Resend](https://resend.com).
   - `api/chat/`: streaming chat route grounded in the portfolio content (retrieval in `src/lib/rag.ts`). The widget that called it is not mounted right now; the route and retrieval code are kept.
   - `api/github/`: reads the contribution calendar. Revalidates every 60s.
   - `work/[slug]/`: case-study pages.
