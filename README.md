@@ -42,8 +42,6 @@ npm run dev
 | Variable | Purpose |
 | --- | --- |
 | `GEMINI_API_KEY` | Needed for the chat route (`/api/chat`) |
-| `CONTACT_TO_EMAIL` | Optional. Inbox for submissions (defaults to the email in `src/data/index.ts`) |
-| `CONTACT_FROM_EMAIL` | Optional. Sender address. `Adrian Salinas <onboarding@resend.dev>` works for testing; verify your own domain in Resend for production |
 | `GITHUB_TOKEN` | Optional and not currently needed. The heatmap reads the public profile page, which includes private contributions while *Settings, Profile, "Include private contributions on my profile"* is on. |
 
 `.env.example` lists every name. Real values go in `.env.local`, which git ignores.
