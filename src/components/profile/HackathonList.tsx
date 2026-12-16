@@ -5,7 +5,12 @@ import Image from 'next/image';
 import { ArrowUpRight, Trophy } from 'lucide-react';
 import { hackathons, isProject, type Project } from '@/lib/hackathons';
 import { AwardPill, OngoingPill, isPodium } from './AwardPill';
-import { HackathonOverviewModal } from './HackathonOverviewModal';
+import dynamic from 'next/dynamic';
+
+const HackathonOverviewModal = dynamic(
+  () => import('./HackathonOverviewModal').then((m) => m.HackathonOverviewModal),
+  { ssr: false },
+);
 
 export const HackathonList = () => {
   const [selected, setSelected] = useState<Project | null>(null);
