@@ -29,9 +29,12 @@ export const RecentActivity = () => (
             sizes="(min-width: 640px) 640px, 100vw"
             className="h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
           />
-          <span className="absolute left-3 top-3 inline-flex h-8 items-center rounded-full bg-primary px-3.5 text-[13.5px] font-medium text-background shadow-md">
+          <time
+            dateTime={item.isoDate}
+            className="absolute left-3 top-3 inline-flex h-8 items-center rounded-full bg-primary px-3.5 text-[13.5px] font-medium text-background shadow-md"
+          >
             {item.date}
-          </span>
+          </time>
         </div>
 
         {item.screenshots && (

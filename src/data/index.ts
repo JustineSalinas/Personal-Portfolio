@@ -141,6 +141,7 @@ export const portfolioData = {
   recentActivity: [
     {
       date: "Dec 12, 2026",
+      isoDate: "2026-12-12",
       title: "Code 99: CSS Hackathon 2026 @ Central Philippine University",
       quote:
         "I believe the best products come from people who love a problem enough to stay with it, even after the finish line.",
