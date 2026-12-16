@@ -46,14 +46,6 @@ npm run dev
 
 `.env.example` lists every name. Real values go in `.env.local`, which git ignores.
 
-### Contact form troubleshooting
-
-When a send fails, the visitor sees "Failed to send message", and the real reason is logged on the server as a `[contact]` line (Vercel: project, Logs, filter `/api/contact`).
-
-- `API key is invalid` (401): the `RESEND_API_KEY` set on the host is wrong. Paste the working key with no quotes or spaces, make sure it is set for **Production**, then **redeploy**. Changed environment values only apply to new deployments.
-- `You can only send testing emails to your own email address` (403): `onboarding@resend.dev` only delivers to the email on your Resend account. Set `CONTACT_TO_EMAIL` to that address, or verify your own domain in Resend and set `CONTACT_FROM_EMAIL`.
-- `Email service is not configured`: `RESEND_API_KEY` is missing on the host.
-
 ### Resend setup
 
 1. **Quick test:** create a free API key at [resend.com](https://resend.com), set `RESEND_API_KEY` in `.env.local`, and keep `CONTACT_FROM_EMAIL=Adrian Salinas <onboarding@resend.dev>`.
