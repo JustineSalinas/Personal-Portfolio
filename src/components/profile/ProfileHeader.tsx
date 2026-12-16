@@ -5,7 +5,10 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { FileText, Instagram, Linkedin, Facebook, Mail } from 'lucide-react';
 import { portfolioData } from '@/data';
-import { ResumeModal } from './ResumeModal';
+import dynamic from 'next/dynamic';
+
+// Only loaded when the Resume pill is first opened, keeping it out of the home bundle.
+const ResumeModal = dynamic(() => import('./ResumeModal').then((m) => m.ResumeModal), { ssr: false });
 
 const { personal } = portfolioData;
 
