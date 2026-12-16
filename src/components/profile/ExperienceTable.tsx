@@ -19,7 +19,9 @@ export const ExperienceTable = ({ limit = 5 }: { limit?: number }) => (
         key={`${item.company}-${item.date}`}
         className="hover-row grid grid-cols-[48px_1fr] items-baseline gap-x-4 gap-y-0.5 py-3.5 sm:grid-cols-[56px_1fr_auto] sm:gap-x-6"
       >
-        <span className="text-[13.5px] tabular-nums text-muted">{yearOf(item.date)}</span>
+        <time dateTime={yearOf(item.date)} className="text-[13.5px] tabular-nums text-muted">
+          {yearOf(item.date)}
+        </time>
         <span className="row-shift text-[15.5px] font-medium text-primary">{item.role}</span>
         <span className="col-start-2 text-[14px] text-muted sm:col-start-auto sm:text-right">
           {shortName(item.company)} · {cityOf(item.location)}
