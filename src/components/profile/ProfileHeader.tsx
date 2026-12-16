@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { FileText, Instagram, Linkedin, Facebook, Mail } from 'lucide-react';
 import { portfolioData } from '@/data';
 import dynamic from 'next/dynamic';
+import { hackathons } from '@/lib/hackathons';
 
 // Only loaded when the Resume pill is first opened, keeping it out of the home bundle.
 const ResumeModal = dynamic(() => import('./ResumeModal').then((m) => m.ResumeModal), { ssr: false });
@@ -42,11 +43,14 @@ const socialLinks = [
  * focus row, and a wide three-up stats row. No framed cards; the
  * surrounding page is the sheet of paper and these are typographic blocks.
  */
+// Span the count covers; update with the count if the window changes.
+const HACKATHON_MONTHS = 8;
+
 export const ProfileHeader = () => {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   const stats: { value: string; label: string }[] = [
-    { value: '8', label: 'Hackathons in 8 months' },
+    { value: String(hackathons.length), label: `Hackathons in ${HACKATHON_MONTHS} months` },
     { value: '2x', label: 'National hackathon podiums' },
     { value: personal.projectsBuilt, label: 'Projects delivered' },
   ];
