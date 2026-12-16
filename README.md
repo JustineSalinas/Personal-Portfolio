@@ -56,7 +56,7 @@ npm run dev
 | `npm run build` | Production build |
 | `npm start` | Serve the production build |
 | `npm run lint` | ESLint |
-| `npm test` | Vitest: contact route, chatbot retrieval, and hackathon list tests |
+| `npm test` | Vitest: contact link, data integrity, chatbot retrieval, and hackathon list tests |
 
 ## Deployment
 
