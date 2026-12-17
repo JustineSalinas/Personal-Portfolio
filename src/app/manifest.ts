@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Adrian Salinas | AI Engineer',
+    name: 'Adrian Salinas | Forward Deployed AI Engineer',
     short_name: 'Adrian Salinas',
     description: 'Portfolio of Adrian Salinas: projects, hackathons, and experience.',
     start_url: '/',

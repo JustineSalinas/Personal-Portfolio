@@ -140,7 +140,7 @@ export const ProfileHeader = () => {
         <span className="text-[14px] text-muted">Current focus</span>
         <span className="flex h-8 items-center gap-2 rounded-full bg-primary px-3.5 text-[14px] font-medium text-background">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-          Project management
+          Forward-deployed engineering
         </span>
         <span className="hover-lift flex h-8 cursor-default items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary hover:bg-surface hover:text-primary">
           Product delivery

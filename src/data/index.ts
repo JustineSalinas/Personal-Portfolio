@@ -2,15 +2,15 @@ export const portfolioData = {
   personal: {
     name: "Adrian Salinas",
     initials: "AJ",
-    title: "Founder & Technical Project Manager",
+    title: "Forward Deployed AI Engineer",
     location: "Iloilo City, Philippines",
     availability: "AVAILABLE FOR OPPORTUNITIES",
-    bio: "Founder of Cascade Development Group, 2x National Hackathon Awardee, and technical project manager from Iloilo. I turn messy manual operations into working systems, and I have led projects from scoping to deployment for clinics, universities, and local businesses.",
+    bio: "Founder of Cascade Development Group, 2x National Hackathon Awardee, and forward deployed AI engineer from Iloilo. I turn messy manual operations into working systems, and I have led projects from scoping to deployment for clinics, universities, and local businesses.",
     longBio: [
       "I help organizations replace <strong class=\"text-primary font-bold\">slow, manual processes</strong> with systems their teams actually use. I scope the problem with the people who live with it, lead the delivery, and ship something measurable: paper attendance for 700+ students replaced, contractor quotations automated, clinic records that keep working offline.",
       "Through <strong class=\"text-primary font-bold\">CDG (Cascade Development Group)</strong>, I run client work end to end, from discovery and sprint planning to launch. I use <span class=\"text-primary font-semibold\">AI and modern software</span> where they save time or money, and I care as much about adoption and business outcomes as about the code behind them. Open to internships, part-time, or full-time opportunities with companies that welcome <em class=\"text-primary not-italic font-semibold\">student status</em>."
     ],
-    tags: ["PROJECT MANAGEMENT", "STARTUP FOUNDER", "PRODUCT DELIVERY", "APPLIED AI", "AGILE & SCRUM", "CLIENT SOLUTIONS", "NEXT.JS", "TYPESCRIPT"],
+    tags: ["FORWARD DEPLOYED ENGINEERING", "STARTUP FOUNDER", "PRODUCT DELIVERY", "APPLIED AI", "AGILE & SCRUM", "CLIENT SOLUTIONS", "NEXT.JS", "TYPESCRIPT"],
     projectsBuilt: "20+",
     services: [
       {
@@ -122,7 +122,7 @@ export const portfolioData = {
     },
     quickFacts: {
       status: "IT 3rd Year Level",
-      focus: "Technical Project Management, Product Delivery, Applied AI",
+      focus: "Forward-Deployed Engineering, Product Delivery, Applied AI",
       lookingFor: "Internships, Part-time, Remote",
       available: "Immediately"
     },
