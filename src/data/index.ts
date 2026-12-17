@@ -296,7 +296,7 @@ export const portfolioData = {
   }[],
   experience: [
     {
-      role: "Full-time Intern",
+      role: "AI-Native MT (AI & Business Innovation Intern)",
       company: "SNOWTEE",
       logo: "/logos/snowtee.png",
       date: "2027",
