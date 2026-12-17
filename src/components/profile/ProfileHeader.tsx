@@ -143,10 +143,10 @@ export const ProfileHeader = () => {
           Forward-deployed engineering
         </span>
         <span className="hover-lift flex h-8 cursor-default items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary hover:bg-surface hover:text-primary">
-          Product delivery
+          Project Manager
         </span>
         <span className="hover-lift flex h-8 cursor-default items-center rounded-full border border-border-strong px-3.5 text-[14px] font-medium text-secondary hover:bg-surface hover:text-primary">
-          Applied AI
+          AI Engineer
         </span>
       </div>
 

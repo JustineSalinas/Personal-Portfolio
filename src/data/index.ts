@@ -122,7 +122,7 @@ export const portfolioData = {
     },
     quickFacts: {
       status: "IT 3rd Year Level",
-      focus: "Forward-Deployed Engineering, Product Delivery, Applied AI",
+      focus: "Forward-Deployed Engineering, Project Manager, AI Engineer",
       lookingFor: "Internships, Part-time, Remote",
       available: "Immediately"
     },
