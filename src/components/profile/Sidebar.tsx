@@ -19,10 +19,11 @@ import {
   Users2,
   Trophy,
   Building2,
+  CalendarDays,
 } from 'lucide-react';
 import { portfolioData } from '@/data';
 import { hackathons } from '@/lib/hackathons';
-import { CONTACT_HREF } from '@/lib/contact';
+import { BOOKING_HREF, CONTACT_HREF } from '@/lib/contact';
 import { TalkWidget } from './TalkWidget';
 import { ThemeToggle } from './ThemeToggle';
 
@@ -208,6 +209,16 @@ const MobileMenu = () => {
                 <Mail size={16} strokeWidth={1.75} />
                 Contact
               </a>
+              <a
+                href={BOOKING_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={close}
+                className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full bg-primary px-4 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
+              >
+                <CalendarDays size={16} strokeWidth={1.75} />
+                Book a meeting
+              </a>
             </div>
 
             <nav aria-label="Section links" className="mt-3 flex-1 px-2 pb-3">
@@ -280,6 +291,15 @@ export const Sidebar = () => {
         >
           <Mail size={16} strokeWidth={1.75} />
           Contact
+        </a>
+        <a
+          href={BOOKING_HREF}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full bg-primary px-4 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
+        >
+          <CalendarDays size={16} strokeWidth={1.75} />
+          Book a meeting
         </a>
       </div>
 

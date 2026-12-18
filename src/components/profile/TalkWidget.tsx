@@ -2,12 +2,11 @@
 
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { CONTACT_HREF } from '@/lib/contact';
+import { BOOKING_HREF } from '@/lib/contact';
 
 /**
  * Fixed to the lower right corner on desktop: a calm availability pill with a
- * single call to action that opens a Gmail compose window, like every other
- * Contact button.
+ * single call to action that opens the Cal.com booking page.
  */
 export const TalkWidget = () => {
   return (
@@ -21,12 +20,12 @@ export const TalkWidget = () => {
           Available for work
         </p>
         <a
-          href={CONTACT_HREF}
+          href={BOOKING_HREF}
           target="_blank"
           rel="noopener noreferrer"
           className="group flex h-9 items-center gap-1 rounded-full bg-primary px-4 text-[14px] font-medium text-background transition-transform hover:-translate-y-[1px] active:translate-y-0 motion-reduce:transition-none"
         >
-          Let&apos;s talk
+          Book a call
           <ArrowUpRight
             size={14}
             strokeWidth={2}

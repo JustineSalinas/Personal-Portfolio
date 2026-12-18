@@ -6,6 +6,7 @@ import type { Metadata } from 'next';
 import { ArrowLeft, ArrowUpRight, Award, Github } from 'lucide-react';
 import { portfolioData } from '@/data';
 import { ContactButton } from '@/components/profile/ContactButton';
+import { BOOKING_HREF } from '@/lib/contact';
 import { PageFrame } from '@/components/profile/SubPageShell';
 import { Tag } from '@/components/profile/Section';
 
@@ -244,7 +245,17 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           )}
 
           <div className="mt-14 border-t border-border pt-6">
-            <ContactButton>Get in touch</ContactButton>
+            <div className="flex flex-wrap items-center gap-3">
+              <ContactButton>Get in touch</ContactButton>
+              <a
+                href={BOOKING_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover-lift inline-flex rounded-lg border border-border px-4 py-2.5 text-[16px] font-medium text-primary transition-colors hover:bg-surface"
+              >
+                Book a call
+              </a>
+            </div>
           </div>
       </article>
     </PageFrame>

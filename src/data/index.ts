@@ -128,6 +128,7 @@ export const portfolioData = {
     },
     contact: {
       email: "ajsalinas005@gmail.com",
+      booking: "https://cal.com/adrian-justin-salinas-jlztro/30min?overlayCalendar=true",
       linkedin: "https://www.linkedin.com/in/adrian-justin-salinas-a4768b226/",
       github: "https://github.com/JustineSalinas",
       facebook: "https://www.facebook.com/profile.php?id=100067117067492",
