@@ -1,22 +1,12 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import Image from 'next/image';
-import { X, Download, ExternalLink, FileText, ZoomIn, ZoomOut } from 'lucide-react';
+import { X, Download, ExternalLink, FileText } from 'lucide-react';
 import { portfolioData } from '@/data';
 
 const { personal } = portfolioData;
 const FILE = personal.contact.resumeFile ?? '/ajsalinas-resume.pdf';
-
-const MIN_ZOOM = 0.5;
-const MAX_ZOOM = 3;
-const ZOOM_STEP = 0.25;
-/** Widest the document column ever gets at 100%, matching Tailwind's max-w-2xl. */
-const MAX_BASE_WIDTH = 42 * 16;
-/** Rendered width below which this resume's body text stops being legible. */
-const LEGIBLE_WIDTH = 780;
-/** Panels narrower than this are phone-sized and open zoomed to fit legible text. */
-const FIT_ON_OPEN_BELOW = 600;
 
 const PAGES = [
   { src: '/resume-2026-12-page-1.webp', label: 'Page 1: Summary, Education, Experience & Hackathons' },
@@ -29,41 +19,10 @@ interface ResumeModalProps {
 }
 
 export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => {
-  const [zoom, setZoom] = useState(1);
-  // Width the document occupies at 100%. Measured rather than assumed, so a
-  // zoom step is the same proportional change on a phone as on a desktop.
-  const [baseWidth, setBaseWidth] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const triggerRef = useRef<HTMLElement | null>(null);
-  const didFit = useRef(false);
-
-  const clamp = (v: number) => Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, v));
-
-  useEffect(() => {
-    if (!isOpen) {
-      didFit.current = false;
-      return;
-    }
-    const measure = () => {
-      const el = scrollRef.current;
-      if (!el) return;
-      const s = getComputedStyle(el);
-      const inner = el.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
-      const base = Math.min(inner, MAX_BASE_WIDTH);
-      setBaseWidth(base);
-      // On a phone the page would open too small to read, so open it fitted to
-      // legible text instead and let the reader pan.
-      if (!didFit.current) {
-        didFit.current = true;
-        setZoom(base < FIT_ON_OPEN_BELOW ? clamp(LEGIBLE_WIDTH / base) : 1);
-      }
-    };
-    measure();
-    window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
-  }, [isOpen]);
 
   // Escape to close, trap Tab inside the dialog, and lock the page behind it.
   useEffect(() => {
@@ -139,33 +98,6 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           </div>
 
           <div className="flex items-center gap-1.5">
-            <div className="flex h-8 items-center rounded-lg border border-border bg-background">
-              <button
-                onClick={() => setZoom((z) => clamp(z - ZOOM_STEP))}
-                disabled={zoom <= MIN_ZOOM}
-                aria-label="Zoom out"
-                title="Zoom out"
-                className="flex h-8 w-8 items-center justify-center rounded-l-lg text-secondary hover:text-primary disabled:cursor-not-allowed disabled:opacity-30"
-              >
-                <ZoomOut size={14} />
-              </button>
-              <button
-                onClick={() => setZoom(1)}
-                title="Reset zoom"
-                className="w-11 text-center font-mono text-[12px] tabular-nums text-muted hover:text-primary"
-              >
-                {Math.round(zoom * 100)}%
-              </button>
-              <button
-                onClick={() => setZoom((z) => clamp(z + ZOOM_STEP))}
-                disabled={zoom >= MAX_ZOOM}
-                aria-label="Zoom in"
-                title="Zoom in"
-                className="flex h-8 w-8 items-center justify-center rounded-r-lg text-secondary hover:text-primary disabled:cursor-not-allowed disabled:opacity-30"
-              >
-                <ZoomIn size={14} />
-              </button>
-            </div>
             <a
               href={FILE}
               target="_blank"
@@ -200,12 +132,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           data-lenis-prevent
           className="flex-1 overflow-auto overscroll-contain bg-surface px-4 py-5 sm:px-6"
         >
-          {/* Zooming past the panel width overflows right and pans horizontally;
-              `mx-auto` resolves to 0 once there is no free space, so nothing clips. */}
-          <div
-            className="mx-auto space-y-6"
-            style={{ width: baseWidth ? baseWidth * zoom : '100%' }}
-          >
+          <div className="mx-auto w-full max-w-2xl space-y-6">
             {PAGES.map((page, i) => (
               <figure key={page.src}>
                 <figcaption className="mb-2 font-mono text-[12px] text-muted">
