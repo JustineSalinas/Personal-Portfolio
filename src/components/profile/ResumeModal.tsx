@@ -19,9 +19,8 @@ const LEGIBLE_WIDTH = 780;
 const FIT_ON_OPEN_BELOW = 600;
 
 const PAGES = [
-  { src: '/resume-page-1.webp', label: 'Page 1: Summary, Education & Experience' },
+  { src: '/resume-page-1.webp', label: 'Page 1: Summary, Education, Experience & Hackathons' },
   { src: '/resume-page-2.webp', label: 'Page 2: Projects, Skills & Certifications' },
-  { src: '/resume-page-3.webp', label: 'Page 3: Certifications (continued)' },
 ];
 
 interface ResumeModalProps {
