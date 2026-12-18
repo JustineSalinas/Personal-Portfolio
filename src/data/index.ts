@@ -116,7 +116,7 @@ export const portfolioData = {
         "IBM Bob 2.0 Global Online Hackathon, Sep 25–27, 2026 (Remote), built Repo Autopsy, a tool that scores public GitHub repositories for new-contributor onboarding",
       ],
       local: [
-        "Code 99: CSS Hackathon 2026 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Frontend Developer)",
+        "Code 99: CSS Hackathon 2026 (Smart Cities and Civic Tech), Dec 12, 2026, Top 13 out of 24 teams, built GovPath, a civic-tech guide to the right government office, documents, and fees in Iloilo City (Project Manager)",
         "Hack Iloilo 2026 (the 2026 Iloilo Province Startup Hackathon), Top 8 Finalist out of 45 entries, Oct 14–16, 2026, Team KasCoders (as team lead, who developed and trained the Tesseract and Qwen OCR models and handled system architecture and business scalability), pitched Gilayon, an offline-first clinic records system validated on-site with the Hospital Management Officer of the Province of Iloilo",
       ],
     },
@@ -561,7 +561,7 @@ export const portfolioData = {
     {
       name: "GovPath",
       logo: "/logos/govpath.png",
-      role: "Frontend Developer",
+      role: "Project Manager",
       demo: "https://govpath-tau.vercel.app",
       blurb: "A guide that helps Iloilo residents find the right office, the documents they need, and what it costs, before they make the trip.",
     },
@@ -579,10 +579,10 @@ export const portfolioData = {
       year: "2026",
       dates: "Dec 12, 2026",
       startDate: "2026-12-12",
-      role: "Frontend Developer",
+      role: "Project Manager",
       // Every role held at this hackathon, shown on the Hackathons timeline.
-      roles: ["Frontend Developer", "Chat Interface", "Map Interface", "Pitcher"],
-      description: "GovPath is a civic-tech guide that helps Iloilo City residents find the right government office, the documents to bring, and what it costs, before they make the trip. It is in beta, and the team plans to keep building it. Built for the Code 99: CSS Hackathon (Smart Cities and Civic Tech) with Earl Nengasca, Aziel Misola, Kervin Sarmiento, and Matthew Tabat. I worked on the frontend, including the chat and map interface.",
+      roles: ["Project Manager", "Pitcher"],
+      description: "GovPath is a civic-tech guide that helps Iloilo City residents find the right government office, the documents to bring, and what it costs, before they make the trip. It is in beta, and the team plans to keep building it. Built for the Code 99: CSS Hackathon (Smart Cities and Civic Tech) with Earl Nengasca, Aziel Misola, Kervin Sarmiento, and Matthew Tabat. I served as project manager and pitched the product.",
       problem: "Getting a government document in Iloilo often takes a second or third trip, because requirements, fees, and office locations are scattered across different sources.",
       solution: "Answers questions in English, Filipino, and Hiligaynon across 15 core services, including PSA, NBI, LTO, SSS, passport, business permit, and barangay certification. It maps offices, including about 180 barangay halls, with route guidance, shows the source and last-verified date for each answer, and saves checklists for signed-in users. It does not generate answers with a language model: it searches hand-verified service records and returns the matching record as written, so it can't invent a fee or requirement, and it says so when it isn't confident.",
       techStack: ["React", "TypeScript", "Vite", "Node.js", "Express", "BM25 Search", "Vercel"],
