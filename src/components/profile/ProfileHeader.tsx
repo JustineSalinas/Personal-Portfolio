@@ -2,7 +2,6 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
 import { FileText, Instagram, Linkedin, Facebook, Mail } from 'lucide-react';
 import { portfolioData } from '@/data';
 import dynamic from 'next/dynamic';
@@ -18,23 +17,35 @@ const socialLinks = [
     name: 'Instagram',
     href: personal.contact.instagram,
     icon: Instagram,
+    // Instagram's mark is a gradient, painted through the shared <defs> below.
+    stroke: 'url(#social-instagram)',
+    tone: 'text-[#d62976]',
   },
   {
     name: 'LinkedIn',
     href: personal.contact.linkedin,
     icon: Linkedin,
+    tone: 'text-[#0a66c2] dark:text-[#5aa9f0]',
   },
   {
     name: 'Facebook',
     href: personal.contact.facebook,
     icon: Facebook,
+    tone: 'text-[#1877f2] dark:text-[#4599ff]',
   },
   {
     name: 'Email',
     href: `mailto:${personal.contact.email}`,
     icon: Mail,
+    tone: 'text-[#ea4335] dark:text-[#f2776c]',
   },
-];
+] as {
+  name: string;
+  href: string;
+  icon: typeof Mail;
+  tone: string;
+  stroke?: string;
+}[];
 
 /**
  * Hero block: the full portrait beside the name, title, Resume pill and
@@ -84,6 +95,16 @@ export const ProfileHeader = () => {
           <p className="mt-1 text-[14px] text-muted sm:text-[15px]">{personal.title}</p>
 
           <nav aria-label="Social links" className="mt-3.5 flex flex-wrap items-center gap-1.5 sm:gap-2">
+            <svg width="0" height="0" className="absolute" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="social-instagram" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stopColor="#feda75" />
+                  <stop offset="0.35" stopColor="#fa7e1e" />
+                  <stop offset="0.65" stopColor="#d62976" />
+                  <stop offset="1" stopColor="#962fbf" />
+                </linearGradient>
+              </defs>
+            </svg>
             {socialLinks.map((link) => {
               const Icon = link.icon;
               const isExternal = link.href.startsWith('http');
@@ -95,9 +116,13 @@ export const ProfileHeader = () => {
                   rel={isExternal ? 'noopener noreferrer' : undefined}
                   aria-label={link.name}
                   title={link.name}
-                  className="flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/60 text-muted transition-all duration-200 hover:-translate-y-0.5 hover:border-border-strong hover:bg-surface hover:text-primary active:translate-y-0 active:scale-95 sm:h-9 sm:w-9"
+                  className={`flex h-8 w-8 items-center justify-center rounded-full border border-border bg-surface/60 ${link.tone} transition-all duration-200 hover:-translate-y-0.5 hover:border-current hover:bg-surface active:translate-y-0 active:scale-95 sm:h-9 sm:w-9`}
                 >
-                  <Icon className="h-[15px] w-[15px] sm:h-4 sm:w-4" strokeWidth={1.75} />
+                  <Icon
+                    className="h-[15px] w-[15px] sm:h-4 sm:w-4"
+                    strokeWidth={1.75}
+                    {...(link.stroke ? { stroke: link.stroke } : {})}
+                  />
                 </a>
               );
             })}
@@ -126,9 +151,14 @@ export const ProfileHeader = () => {
       <p className="mt-6 text-[16px] leading-[1.75] text-secondary">
         Every industry runs on something broken that everyone has learned to tolerate. I rethink
         it from first principles and build what replaces it. Not better. Different. I run{' '}
-        <Link href="/about" className="font-medium text-primary underline-offset-4 hover:underline">
+        <a
+          href="https://cdgsolutions.dev"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-primary underline decoration-border-strong underline-offset-4 transition-colors hover:decoration-primary"
+        >
           Cascade Development Group
-        </Link>
+        </a>
         , and I&apos;m open to internships, part-time, and remote roles.
       </p>
 
