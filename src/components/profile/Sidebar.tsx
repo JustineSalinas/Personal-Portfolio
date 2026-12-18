@@ -214,7 +214,7 @@ const MobileMenu = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={close}
-                className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full bg-primary px-4 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
+                className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full px-4 text-[15px] font-medium text-primary shadow-[inset_0_0_0_1px_var(--border),0_1px_2px_rgba(17,17,19,0.06),0_4px_10px_rgba(17,17,19,0.04)] transition-colors hover:bg-surface"
               >
                 <CalendarDays size={16} strokeWidth={1.75} />
                 Book a meeting
@@ -296,7 +296,7 @@ export const Sidebar = () => {
           href={BOOKING_HREF}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full bg-primary px-4 text-[15px] font-medium text-background transition-opacity hover:opacity-90"
+          className="mt-2 flex h-[46px] w-full items-center gap-2 rounded-full px-4 text-[15px] font-medium text-primary shadow-[inset_0_0_0_1px_var(--border),inset_0_1px_0_0_rgba(255,255,255,0.6),0_1px_2px_rgba(17,17,19,0.06),0_4px_10px_rgba(17,17,19,0.04)] transition-colors hover:bg-surface"
         >
           <CalendarDays size={16} strokeWidth={1.75} />
           Book a meeting
